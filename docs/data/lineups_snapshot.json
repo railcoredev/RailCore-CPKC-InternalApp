@@ -1,7 +1,7 @@
 {
  "shared_crew_projection": {
   "model": "seats-v3",
-  "calculated_at": "2026-11-29T05:22:06.499002+00:00",
+  "calculated_at": "2026-11-29T16:11:11.643189+00:00",
   "policy_basis": "explicit_per_leg_calling_groups_and_candidate_eligibility",
   "trains": [],
   "rules_applied": [
@@ -215,6 +215,10 @@
     "member": "BROWN,(CHANCE)",
     "reason": "conductor_board_craft_or_status_unverified",
     "raw_craft_code": "RC"
+   },
+   {
+    "member": "PEREZ,(JASPER)",
+    "reason": "extra_scheduled_rest_day"
    }
   ],
   "assessment_policy": {
@@ -307,8 +311,8 @@
      "notice_status": "not_yet_linked",
      "note": "Operator confirmed current 6-and-2; notice effective date and identifier not yet verified. Do not backdate this confirmation or apply it to other terminals."
     },
-    "call_before": null,
-    "duty_before": null,
+    "call_before": "2026-11-30T21:59:00-06:00",
+    "duty_before": "2026-11-30T23:59:00-06:00",
     "note": "Schedule check only; rest, standing, bookoff and actual-call guards still apply."
    },
    {
@@ -427,33 +431,6 @@
     "raw_craft_code": "RC",
     "operational_seat": "AE_CO",
     "schedule_eligible": true,
-    "reason": "confirmed_schedule_window",
-    "schedule_confirmation": {
-     "terminal": "OT",
-     "assignment_pattern": "(?:EX|OB|OBOB|SW|SWSW)0*[0-9]{1,2}(?:EN|AE|CO|ET|TT)?",
-     "schedule": "6-2",
-     "confirmed_as_of": "2026-09-22",
-     "valid_through": null,
-     "source": "operator_confirmed",
-     "confirmed_by": "Aaron Ludwig",
-     "scope": "Current Ottumwa extra board and OB/SW pools; per-assignment matrix group remains distinct",
-     "matrix_reference": "ado_matrix_2026.json",
-     "notice_reference": null,
-     "notice_status": "not_yet_linked",
-     "note": "Operator confirmed current 6-and-2; notice effective date and identifier not yet verified. Do not backdate this confirmation or apply it to other terminals."
-    },
-    "call_before": null,
-    "duty_before": null,
-    "note": "Schedule check only; rest, standing, bookoff and actual-call guards still apply."
-   },
-   {
-    "member": "PEREZ,(JASPER)",
-    "rule_id": "OT_EXTRA_CONDUCTOR_FALLBACK",
-    "rule_version": "2026-09-23.1",
-    "raw_board_title": "OTT SWITCHMAN XTRABRD POSITION",
-    "raw_craft_code": "",
-    "operational_seat": "AE_CO",
-    "schedule_eligible": true,
     "reason": "pre_rest_day_cutoff_unverified",
     "schedule_confirmation": {
      "terminal": "OT",
@@ -469,8 +446,22 @@
      "notice_status": "not_yet_linked",
      "note": "Operator confirmed current 6-and-2; notice effective date and identifier not yet verified. Do not backdate this confirmation or apply it to other terminals."
     },
-    "call_before": "2026-11-28T00:00:00-06:00",
-    "duty_before": "2026-11-28T00:00:00-06:00",
+    "call_before": "2026-11-30T00:00:00-06:00",
+    "duty_before": "2026-11-30T00:00:00-06:00",
+    "note": "Schedule check only; rest, standing, bookoff and actual-call guards still apply."
+   },
+   {
+    "member": "PEREZ,(JASPER)",
+    "rule_id": "OT_EXTRA_CONDUCTOR_FALLBACK",
+    "rule_version": "2026-09-23.1",
+    "raw_board_title": "OTT SWITCHMAN XTRABRD POSITION",
+    "raw_craft_code": "",
+    "operational_seat": "AE_CO",
+    "schedule_eligible": false,
+    "reason": "extra_scheduled_rest_day",
+    "schedule_confirmation": null,
+    "call_before": null,
+    "duty_before": null,
     "note": "Schedule check only; rest, standing, bookoff and actual-call guards still apply."
    }
   ],
@@ -886,10 +877,10 @@
  },
  "meta": {
   "collection_state": "awaiting_login",
-  "collection_message": "Session lost; checking login and terminal launch. Collection has not resumed.",
+  "collection_message": "Session lost; recovering (auto-login + RSA).",
   "feed": "railcore_lineups",
   "feed_version": 1,
-  "generated_at": "2026-11-29T05:22:06+00:00",
+  "generated_at": "2026-11-29T16:11:11+00:00",
   "names_mode": "full",
   "source_runs": {
    "train_lineup": "sched_20261128_205449",
@@ -3598,27 +3589,27 @@
        {
         "craft": "EN",
         "hos": {
-         "band": "green",
-         "label": "11h 34m",
-         "minutes": 694
+         "band": "orange",
+         "label": "0h 46m",
+         "minutes": 46
         },
         "name": "LAPOINT,(CAMERON)"
        },
        {
         "craft": "AE",
         "hos": {
-         "band": "green",
-         "label": "11h 34m",
-         "minutes": 694
+         "band": "orange",
+         "label": "0h 46m",
+         "minutes": 46
         },
         "name": "FERNANDEZ,(DANILO)"
        },
        {
         "craft": "ET",
         "hos": {
-         "band": "green",
-         "label": "11h 34m",
-         "minutes": 694
+         "band": "orange",
+         "label": "0h 46m",
+         "minutes": 46
         },
         "name": "CONWELL,(JOSHUA)"
        }
@@ -4918,26 +4909,7 @@
      {
       "crewed": true,
       "date_time": "11/28-2255",
-      "eng_crew": [
-       {
-        "craft": "EN",
-        "hos": {
-         "band": "yellow",
-         "label": "2h 39m",
-         "minutes": 159
-        },
-        "name": "HATFIELD,(JARROD)"
-       },
-       {
-        "craft": "AE",
-        "hos": {
-         "band": "yellow",
-         "label": "2h 39m",
-         "minutes": 159
-        },
-        "name": "COMSTOCK,(JUSTYCE)"
-       }
-      ],
+      "eng_crew": [],
       "eng_crew_count": "1",
       "eng_crew_district": "8IDA",
       "eng_crew_pool": "DA",
@@ -4945,27 +4917,27 @@
        {
         "craft": "EN",
         "hos": {
-         "band": "green",
-         "label": "11h 34m",
-         "minutes": 694
+         "band": "orange",
+         "label": "0h 46m",
+         "minutes": 46
         },
         "name": "LAPOINT,(CAMERON)"
        },
        {
         "craft": "AE",
         "hos": {
-         "band": "green",
-         "label": "11h 34m",
-         "minutes": 694
+         "band": "orange",
+         "label": "0h 46m",
+         "minutes": 46
         },
         "name": "FERNANDEZ,(DANILO)"
        },
        {
         "craft": "ET",
         "hos": {
-         "band": "green",
-         "label": "11h 34m",
-         "minutes": 694
+         "band": "orange",
+         "label": "0h 46m",
+         "minutes": 46
         },
         "name": "CONWELL,(JOSHUA)"
        }
@@ -5083,19 +5055,9 @@
       "trn_planned_crew": []
      },
      {
-      "crewed": true,
+      "crewed": false,
       "date_time": "11/29-0458",
-      "eng_crew": [
-       {
-        "craft": "EN",
-        "hos": {
-         "band": "green",
-         "label": "9h 39m",
-         "minutes": 579
-        },
-        "name": "WHITWORTH,(JOHN)"
-       }
-      ],
+      "eng_crew": [],
       "eng_crew_count": "1",
       "eng_crew_district": "8IKC",
       "eng_crew_pool": "KA",
@@ -5116,36 +5078,16 @@
       "subdistrict": "",
       "train_asgn": "576-355",
       "train_type": "C",
-      "trn_crew": [
-       {
-        "craft": "CO",
-        "hos": {
-         "band": "green",
-         "label": "9h 39m",
-         "minutes": 579
-        },
-        "name": "NEPTUNE,(TYLER)"
-       }
-      ],
+      "trn_crew": [],
       "trn_crew_count": "1",
       "trn_crew_district": "8IKC",
       "trn_crew_pool": "KA",
       "trn_planned_crew": []
      },
      {
-      "crewed": true,
+      "crewed": false,
       "date_time": "11/29-0723",
-      "eng_crew": [
-       {
-        "craft": "EN",
-        "hos": {
-         "band": "green",
-         "label": "7h 39m",
-         "minutes": 459
-        },
-        "name": "DUNCAN,(ZACH)"
-       }
-      ],
+      "eng_crew": [],
       "eng_crew_count": "1",
       "eng_crew_district": "8IKC",
       "eng_crew_pool": "KA",
@@ -5166,17 +5108,7 @@
       "subdistrict": "",
       "train_asgn": "180-28",
       "train_type": "C",
-      "trn_crew": [
-       {
-        "craft": "CO",
-        "hos": {
-         "band": "green",
-         "label": "7h 39m",
-         "minutes": 459
-        },
-        "name": "NELSON,(GARRET)"
-       }
-      ],
+      "trn_crew": [],
       "trn_crew_count": "1",
       "trn_crew_district": "8IKC",
       "trn_crew_pool": "KA",
@@ -7777,7 +7709,7 @@
   "board_count": 11,
   "boards": [
    {
-    "age_seconds": 8670,
+    "age_seconds": 47568,
     "captured_at": "2026-11-29T02:56:33.133920+00:00",
     "label": "OTTUMWA ENG XTRA BRD",
     "menu_path": "1_04",
@@ -7806,7 +7738,7 @@
       "ushr": "",
       "rest_state": "working",
       "rest_until": null,
-      "rest_calculated_at": "2026-11-28T23:21:17",
+      "rest_calculated_at": "2026-11-29T10:09:46",
       "rest_board": "OTTUMWA ENG XTRA BRD POSITION",
       "rest_evidence": [
        "junior_in_craft",
@@ -7836,7 +7768,7 @@
       "ushr": "",
       "rest_state": "working",
       "rest_until": null,
-      "rest_calculated_at": "2026-11-28T23:21:17",
+      "rest_calculated_at": "2026-11-29T10:09:46",
       "rest_board": "OTTUMWA ENG XTRA BRD POSITION",
       "rest_evidence": [
        "currently_on_duty"
@@ -7865,7 +7797,7 @@
       "ushr": "",
       "rest_state": "availability_unknown",
       "rest_until": null,
-      "rest_calculated_at": "2026-11-28T23:21:17",
+      "rest_calculated_at": "2026-11-29T10:09:46",
       "rest_board": "OTTUMWA ENG XTRA BRD POSITION",
       "rest_evidence": [
        "rest_evidence_missing"
@@ -7894,7 +7826,7 @@
       "ushr": "",
       "rest_state": "availability_unknown",
       "rest_until": null,
-      "rest_calculated_at": "2026-11-28T23:21:17",
+      "rest_calculated_at": "2026-11-29T10:09:46",
       "rest_board": "OTTUMWA ENG XTRA BRD POSITION",
       "rest_evidence": [
        "rest_evidence_missing"
@@ -7923,7 +7855,7 @@
       "ushr": "",
       "rest_state": "on_board",
       "rest_until": "2026-11-28T12:45",
-      "rest_calculated_at": "2026-11-28T23:21:17",
+      "rest_calculated_at": "2026-11-29T10:09:46",
       "rest_board": "OTTUMWA ENG XTRA BRD POSITION",
       "rest_evidence": [
        "basic_rest_10h",
@@ -7953,7 +7885,7 @@
       "ushr": "",
       "rest_state": "availability_unknown",
       "rest_until": null,
-      "rest_calculated_at": "2026-11-28T23:21:17",
+      "rest_calculated_at": "2026-11-29T10:09:46",
       "rest_board": "OTTUMWA ENG XTRA BRD POSITION",
       "rest_evidence": [
        "rest_evidence_missing"
@@ -7982,7 +7914,7 @@
       "ushr": "",
       "rest_state": "on_board",
       "rest_until": "2026-11-28T17:25",
-      "rest_calculated_at": "2026-11-28T23:21:17",
+      "rest_calculated_at": "2026-11-29T10:09:46",
       "rest_board": "OTTUMWA ENG XTRA BRD POSITION",
       "rest_evidence": [
        "basic_rest_10h",
@@ -7997,7 +7929,7 @@
     "subdistrict": "OT"
    },
    {
-    "age_seconds": 8662,
+    "age_seconds": 47560,
     "captured_at": "2026-11-29T02:56:40.800698+00:00",
     "label": "OB POOLS IN OTT TURN ORDER",
     "menu_path": "1_05",
@@ -8147,7 +8079,7 @@
     "subdistrict": "OT"
    },
    {
-    "age_seconds": 8654,
+    "age_seconds": 47552,
     "captured_at": "2026-11-29T02:56:48.534516+00:00",
     "label": "OB POOLS IN OTT POSITION",
     "menu_path": "1_06",
@@ -8176,7 +8108,7 @@
       "ushr": "",
       "rest_state": "on_board",
       "rest_until": "2026-11-28T15:45",
-      "rest_calculated_at": "2026-11-28T23:21:17",
+      "rest_calculated_at": "2026-11-29T10:09:46",
       "rest_board": "OB POOLS IN OTT POSITION",
       "rest_evidence": [
        "board_mtod"
@@ -8205,7 +8137,7 @@
       "ushr": "",
       "rest_state": "availability_unknown",
       "rest_until": null,
-      "rest_calculated_at": "2026-11-28T23:21:17",
+      "rest_calculated_at": "2026-11-29T10:09:46",
       "rest_board": "OB POOLS IN OTT POSITION",
       "rest_evidence": [
        "rest_evidence_missing"
@@ -8219,7 +8151,7 @@
     "subdistrict": "OT"
    },
    {
-    "age_seconds": 8649,
+    "age_seconds": 47547,
     "captured_at": "2026-11-29T02:56:53.737936+00:00",
     "label": "OB POOLS IN BVL POSITION",
     "menu_path": "1_07",
@@ -8232,7 +8164,7 @@
     "subdistrict": "OT"
    },
    {
-    "age_seconds": 8644,
+    "age_seconds": 47542,
     "captured_at": "2026-11-29T02:56:58.989140+00:00",
     "label": "OB POOLS IN IMS POSITION",
     "menu_path": "1_08",
@@ -8245,7 +8177,7 @@
     "subdistrict": "OT"
    },
    {
-    "age_seconds": 8639,
+    "age_seconds": 47537,
     "captured_at": "2026-11-29T02:57:04.164238+00:00",
     "label": "DA POOLS IN OTT POSITION",
     "menu_path": "1_09",
@@ -8274,7 +8206,7 @@
       "ushr": "2235",
       "rest_state": "on_board",
       "rest_until": "2026-11-28T22:35",
-      "rest_calculated_at": "2026-11-28T23:21:17",
+      "rest_calculated_at": "2026-11-29T10:09:46",
       "rest_board": "DA POOLS IN OTT POSITION",
       "rest_evidence": [
        "board_mtod"
@@ -8303,7 +8235,7 @@
       "ushr": "2235",
       "rest_state": "on_board",
       "rest_until": "2026-11-28T22:35",
-      "rest_calculated_at": "2026-11-28T23:21:17",
+      "rest_calculated_at": "2026-11-29T10:09:46",
       "rest_board": "DA POOLS IN OTT POSITION",
       "rest_evidence": [
        "board_mtod"
@@ -8330,12 +8262,13 @@
       "turn_hours": "0040 0053",
       "turn_info": "",
       "ushr": "0053",
-      "rest_state": "resting",
+      "rest_state": "on_board",
       "rest_until": "2026-11-29T00:40",
-      "rest_calculated_at": "2026-11-28T23:21:17",
+      "rest_calculated_at": "2026-11-29T10:09:46",
       "rest_board": "DA POOLS IN OTT POSITION",
       "rest_evidence": [
-       "board_mtod"
+       "board_mtod",
+       "lineup_short_1_trains_for_rank_2"
       ]
      },
      {
@@ -8359,12 +8292,13 @@
       "turn_hours": "0040 0040",
       "turn_info": "",
       "ushr": "0040",
-      "rest_state": "resting",
+      "rest_state": "on_board",
       "rest_until": "2026-11-29T00:40",
-      "rest_calculated_at": "2026-11-28T23:21:17",
+      "rest_calculated_at": "2026-11-29T10:09:46",
       "rest_board": "DA POOLS IN OTT POSITION",
       "rest_evidence": [
-       "board_mtod"
+       "board_mtod",
+       "lineup_short_1_trains_for_rank_2"
       ]
      }
     ],
@@ -8375,7 +8309,7 @@
     "subdistrict": "OT"
    },
    {
-    "age_seconds": 8634,
+    "age_seconds": 47531,
     "captured_at": "2026-11-29T02:57:09.352945+00:00",
     "label": "KA POOLS IN OTT POSITION",
     "menu_path": "1_10",
@@ -8404,7 +8338,7 @@
       "ushr": "2300",
       "rest_state": "on_board",
       "rest_until": "2026-11-28T23:00",
-      "rest_calculated_at": "2026-11-28T23:21:17",
+      "rest_calculated_at": "2026-11-29T10:09:46",
       "rest_board": "KA POOLS IN OTT POSITION",
       "rest_evidence": [
        "board_mtod"
@@ -8433,7 +8367,7 @@
       "ushr": "2300",
       "rest_state": "on_board",
       "rest_until": "2026-11-28T23:00",
-      "rest_calculated_at": "2026-11-28T23:21:17",
+      "rest_calculated_at": "2026-11-29T10:09:46",
       "rest_board": "KA POOLS IN OTT POSITION",
       "rest_evidence": [
        "board_mtod"
@@ -8460,9 +8394,9 @@
       "turn_hours": "0343 0343",
       "turn_info": "",
       "ushr": "0343",
-      "rest_state": "resting",
+      "rest_state": "on_board",
       "rest_until": "2026-11-29T03:43",
-      "rest_calculated_at": "2026-11-28T23:21:17",
+      "rest_calculated_at": "2026-11-29T10:09:46",
       "rest_board": "KA POOLS IN OTT POSITION",
       "rest_evidence": [
        "board_mtod"
@@ -8489,9 +8423,9 @@
       "turn_hours": "0342 0342",
       "turn_info": "",
       "ushr": "0342",
-      "rest_state": "resting",
+      "rest_state": "on_board",
       "rest_until": "2026-11-29T03:42",
-      "rest_calculated_at": "2026-11-28T23:21:17",
+      "rest_calculated_at": "2026-11-29T10:09:46",
       "rest_board": "KA POOLS IN OTT POSITION",
       "rest_evidence": [
        "board_mtod"
@@ -8505,7 +8439,7 @@
     "subdistrict": "OT"
    },
    {
-    "age_seconds": 8628,
+    "age_seconds": 47526,
     "captured_at": "2026-11-29T02:57:14.564274+00:00",
     "label": "SW POOLS IN OTT POSITION",
     "menu_path": "1_11",
@@ -8534,7 +8468,7 @@
       "ushr": "",
       "rest_state": "availability_unknown",
       "rest_until": null,
-      "rest_calculated_at": "2026-11-28T23:21:17",
+      "rest_calculated_at": "2026-11-29T10:09:46",
       "rest_board": "SW POOLS IN OTT POSITION",
       "rest_evidence": [
        "rest_evidence_missing"
@@ -8563,7 +8497,7 @@
       "ushr": "",
       "rest_state": "availability_unknown",
       "rest_until": null,
-      "rest_calculated_at": "2026-11-28T23:21:17",
+      "rest_calculated_at": "2026-11-29T10:09:46",
       "rest_board": "SW POOLS IN OTT POSITION",
       "rest_evidence": [
        "rest_evidence_missing"
@@ -8592,7 +8526,7 @@
       "ushr": "",
       "rest_state": "working",
       "rest_until": null,
-      "rest_calculated_at": "2026-11-28T23:21:17",
+      "rest_calculated_at": "2026-11-29T10:09:46",
       "rest_board": "SW POOLS IN OTT POSITION",
       "rest_evidence": [
        "currently_on_duty"
@@ -8606,7 +8540,7 @@
     "subdistrict": "OT"
    },
    {
-    "age_seconds": 8623,
+    "age_seconds": 47521,
     "captured_at": "2026-11-29T02:57:19.722226+00:00",
     "label": "SW POOLS IN KC POSITION",
     "menu_path": "1_12",
@@ -8635,11 +8569,10 @@
       "ushr": "",
       "rest_state": "on_board",
       "rest_until": "2026-11-28T18:50",
-      "rest_calculated_at": "2026-11-28T23:21:17",
+      "rest_calculated_at": "2026-11-29T10:09:46",
       "rest_board": "SW POOLS IN KC  POSITION",
       "rest_evidence": [
-       "basic_rest_10h",
-       "no_lineup_trains_for_pool_at_04690"
+       "basic_rest_10h"
       ]
      },
      {
@@ -8665,11 +8598,10 @@
       "ushr": "",
       "rest_state": "on_board",
       "rest_until": "2026-11-28T18:49",
-      "rest_calculated_at": "2026-11-28T23:21:17",
+      "rest_calculated_at": "2026-11-29T10:09:46",
       "rest_board": "SW POOLS IN KC  POSITION",
       "rest_evidence": [
-       "basic_rest_10h",
-       "no_lineup_trains_for_pool_at_04690"
+       "basic_rest_10h"
       ]
      },
      {
@@ -8693,13 +8625,12 @@
       "turn_hours": "0635 0635",
       "turn_info": "",
       "ushr": "0635",
-      "rest_state": "resting",
+      "rest_state": "on_board",
       "rest_until": "2026-11-29T06:35",
-      "rest_calculated_at": "2026-11-28T23:21:17",
+      "rest_calculated_at": "2026-11-29T10:09:46",
       "rest_board": "SW POOLS IN KC  POSITION",
       "rest_evidence": [
-       "board_mtod",
-       "no_lineup_trains_for_pool_at_04690"
+       "board_mtod"
       ]
      },
      {
@@ -8723,13 +8654,13 @@
       "turn_hours": "0635 0635",
       "turn_info": "",
       "ushr": "0635",
-      "rest_state": "resting",
+      "rest_state": "on_board",
       "rest_until": "2026-11-29T06:35",
-      "rest_calculated_at": "2026-11-28T23:21:17",
+      "rest_calculated_at": "2026-11-29T10:09:46",
       "rest_board": "SW POOLS IN KC  POSITION",
       "rest_evidence": [
        "board_mtod",
-       "no_lineup_trains_for_pool_at_04690"
+       "lineup_short_1_trains_for_rank_2"
       ]
      }
     ],
@@ -8740,7 +8671,7 @@
     "subdistrict": "OT"
    },
    {
-    "age_seconds": 8615,
+    "age_seconds": 47513,
     "captured_at": "2026-11-29T02:57:27.487072+00:00",
     "label": "SW POOLS IN DA POSITION",
     "menu_path": "1_13",
@@ -8753,7 +8684,7 @@
     "subdistrict": "OT"
    },
    {
-    "age_seconds": 8606,
+    "age_seconds": 47504,
     "captured_at": "2026-11-29T02:57:36.673209+00:00",
     "label": "OTT SWITCHMAN XTRA BRD",
     "menu_path": "2_04",
@@ -8780,13 +8711,12 @@
       "turn_hours": "",
       "turn_info": "00",
       "ushr": "",
-      "rest_state": "on_board",
-      "rest_until": "2026-11-28T07:38",
-      "rest_calculated_at": "2026-11-28T23:21:17",
+      "rest_state": "availability_unknown",
+      "rest_until": null,
+      "rest_calculated_at": "2026-11-29T10:09:46",
       "rest_board": "OTT SWITCHMAN XTRABRD POSITION",
       "rest_evidence": [
-       "basic_rest_10h",
-       "xtraboard_no_lineup_walk"
+       "rest_evidence_missing"
       ]
      },
      {
@@ -8812,7 +8742,7 @@
       "ushr": "",
       "rest_state": "on_board",
       "rest_until": "2026-11-28T12:32",
-      "rest_calculated_at": "2026-11-28T23:21:17",
+      "rest_calculated_at": "2026-11-29T10:09:46",
       "rest_board": "OTT SWITCHMAN XTRABRD POSITION",
       "rest_evidence": [
        "basic_rest_10h",
@@ -8842,10 +8772,10 @@
       "ushr": "",
       "rest_state": "availability_unknown",
       "rest_until": null,
-      "rest_calculated_at": "2026-11-28T23:21:17",
+      "rest_calculated_at": "2026-11-29T10:09:46",
       "rest_board": "OTT SWITCHMAN XTRABRD POSITION",
       "rest_evidence": [
-       "pre_rest_cutoff",
+       "rest_day",
        "ado_days_off_0001",
        "availability_conflict_requires_reconciliation"
       ]
@@ -17675,1256 +17605,6 @@
      "turn": "DA02",
      "on_duty": "0045",
      "off_duty": "0400"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "KK20",
-   "on_duty": "2359",
-   "off_duty": "1133",
-   "depart": "04690",
-   "arrive": "04690",
-   "pool": "LO",
-   "members": [
-    {
-     "craft": "CO",
-     "name": "COLSTROM,(DAVID)",
-     "turn": "OKAT20",
-     "on_duty": "2359",
-     "off_duty": "1133"
-    },
-    {
-     "craft": "EN",
-     "name": "TEEL,(DARRELL)IFG",
-     "turn": "OKAT20",
-     "on_duty": "2359",
-     "off_duty": "1131"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "KK20 PLT",
-   "on_duty": "2359",
-   "off_duty": "1133",
-   "depart": "04690",
-   "arrive": "04690",
-   "pool": "EW",
-   "members": [
-    {
-     "craft": "EN",
-     "name": "KACZMAREK,(DAN)P",
-     "turn": "MU01",
-     "on_duty": "2359",
-     "off_duty": "1133"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "576-35101",
-   "on_duty": "2230",
-   "off_duty": "1015",
-   "depart": "04640",
-   "arrive": "04640",
-   "pool": "DA",
-   "members": [
-    {
-     "craft": "CO",
-     "name": "ROBINSON,(SHERRON)BV",
-     "turn": "DA10",
-     "on_duty": "2230",
-     "off_duty": "1015"
-    },
-    {
-     "craft": "EN",
-     "name": "LYTLE,(JUSTIN)QBV",
-     "turn": "DA10",
-     "on_duty": "2230",
-     "off_duty": "1005"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "261-22",
-   "on_duty": "2210",
-   "off_duty": "0607",
-   "depart": "04664",
-   "arrive": "04664",
-   "pool": "EW",
-   "members": [
-    {
-     "craft": "CO",
-     "name": "GRELK,(RUGER)*",
-     "turn": "MU01",
-     "on_duty": "2210",
-     "off_duty": "0607"
-    },
-    {
-     "craft": "EN",
-     "name": "FELLER,(DANIEL)NQBV",
-     "turn": "MU01",
-     "on_duty": "2210",
-     "off_duty": "0607"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "860-217",
-   "on_duty": "2200",
-   "off_duty": "1025",
-   "depart": "04690",
-   "arrive": "04855",
-   "pool": "KA",
-   "members": [
-    {
-     "craft": "AE",
-     "name": "MILLER-SWAIN,(ALEX)P",
-     "turn": "KA04",
-     "on_duty": "2200",
-     "off_duty": "1025"
-    },
-    {
-     "craft": "EN",
-     "name": "MOFFITT,(JASON)P",
-     "turn": "KA04",
-     "on_duty": "2200",
-     "off_duty": "1025"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "252-22",
-   "on_duty": "2130",
-   "off_duty": "0905",
-   "depart": "04540",
-   "arrive": "04640",
-   "pool": "DA",
-   "members": [
-    {
-     "craft": "CO",
-     "name": "HARING,(ALEX)QBV",
-     "turn": "DA21",
-     "on_duty": "2130",
-     "off_duty": "0900"
-    },
-    {
-     "craft": "EN",
-     "name": "CAVINS,(NOAH)QBV",
-     "turn": "DA05",
-     "on_duty": "2130",
-     "off_duty": "0905"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "K75-21",
-   "on_duty": "2000",
-   "off_duty": "0710",
-   "depart": "04640",
-   "arrive": "04640",
-   "pool": "LO",
-   "members": [
-    {
-     "craft": "CO",
-     "name": "EDWARDS,(DERICK)BV",
-     "turn": "ODVT75",
-     "on_duty": "2000",
-     "off_duty": "0710"
-    },
-    {
-     "craft": "EN",
-     "name": "MOONEY,(KORY)QBV",
-     "turn": "ODVT75",
-     "on_duty": "2000",
-     "off_duty": "0710"
-    },
-    {
-     "craft": "B1",
-     "name": "WILSON,(MAX)NQ",
-     "turn": "ODVT75",
-     "on_duty": "2000",
-     "off_duty": "0637"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "280-21",
-   "on_duty": "1955",
-   "off_duty": "0747",
-   "depart": "04617",
-   "arrive": "04640",
-   "pool": "DA",
-   "members": [
-    {
-     "craft": "CO",
-     "name": "KINER,(ERICK)QBVAE",
-     "turn": "DA07",
-     "on_duty": "1955",
-     "off_duty": "0747"
-    },
-    {
-     "craft": "EN",
-     "name": "STONE,(JOSH)QBV",
-     "turn": "DA07",
-     "on_duty": "1955",
-     "off_duty": "0747"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "KD71LCL",
-   "on_duty": "1900",
-   "off_duty": "0642",
-   "depart": "04640",
-   "arrive": "04640",
-   "pool": "LO",
-   "members": [
-    {
-     "craft": "CO",
-     "name": "DEKEYZER,(BRIAN)BV",
-     "turn": "ODAT71",
-     "on_duty": "1900",
-     "off_duty": "0642"
-    },
-    {
-     "craft": "EN",
-     "name": "TURCINHODZIC,(SANI)NQB",
-     "turn": "ODAT71",
-     "on_duty": "1900",
-     "off_duty": "0636"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "180-21 01",
-   "on_duty": "1900",
-   "off_duty": "0554",
-   "depart": "04541",
-   "arrive": "04664",
-   "pool": "OB",
-   "members": [
-    {
-     "craft": "CO",
-     "name": "NELSON,(GARRET)BV",
-     "turn": "OB13",
-     "on_duty": "1900",
-     "off_duty": "0550"
-    },
-    {
-     "craft": "ET",
-     "name": "MURPHY,(ADAM)BVIFG",
-     "turn": "MU01",
-     "on_duty": "1900",
-     "off_duty": "0554"
-    },
-    {
-     "craft": "EN",
-     "name": "DUNCAN,(ZACH)BV",
-     "turn": "MU01",
-     "on_duty": "1900",
-     "off_duty": "0550"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "D859-130",
-   "on_duty": "1850",
-   "off_duty": "0035",
-   "depart": "04664",
-   "arrive": "04640",
-   "pool": "DA",
-   "members": [
-    {
-     "craft": "EN",
-     "name": "WHITWORTH,(JOHN)QBV@D",
-     "turn": "DA11",
-     "on_duty": "1850",
-     "off_duty": "0035"
-    },
-    {
-     "craft": "TT",
-     "name": "RICHMOND, (BRIAN)",
-     "turn": "XX11",
-     "on_duty": "1850",
-     "off_duty": "0035"
-    },
-    {
-     "craft": "CO",
-     "name": "SARGENT,(AUSTIN)BV",
-     "turn": "DA15",
-     "on_duty": "1850",
-     "off_duty": "0035"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "252-21 ET",
-   "on_duty": "1840",
-   "off_duty": "0651",
-   "depart": "04664",
-   "arrive": "04690",
-   "pool": "SW",
-   "members": [
-    {
-     "craft": "ET",
-     "name": "MASSEY,(COLLIN)",
-     "turn": "XX05",
-     "on_duty": "1840",
-     "off_duty": "0651"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "KU83LCL",
-   "on_duty": "1830",
-   "off_duty": "0427",
-   "depart": "04649",
-   "arrive": "04649",
-   "pool": "LO",
-   "members": [
-    {
-     "craft": "B1",
-     "name": "BRANDENBURG,(BRENDAN)",
-     "turn": "OMTT83",
-     "on_duty": "1830",
-     "off_duty": "0427"
-    },
-    {
-     "craft": "CO",
-     "name": "SALO,(ERICK)NQRD",
-     "turn": "OMTT83",
-     "on_duty": "1830",
-     "off_duty": "0427"
-    },
-    {
-     "craft": "EN",
-     "name": "BRANDENBURG,(WES)NQBV",
-     "turn": "OMTT83",
-     "on_duty": "1830",
-     "off_duty": "0427"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "252-21",
-   "on_duty": "1830",
-   "off_duty": "0650",
-   "depart": "04664",
-   "arrive": "04690",
-   "pool": "KA",
-   "members": [
-    {
-     "craft": "AE",
-     "name": "COLLINS,(THADD)P",
-     "turn": "KA02",
-     "on_duty": "1830",
-     "off_duty": "0650"
-    },
-    {
-     "craft": "EN",
-     "name": "LOUGHMILLER,(BARRY)P",
-     "turn": "KA03",
-     "on_duty": "1830",
-     "off_duty": "0650"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "DYARD-21",
-   "on_duty": "1800",
-   "off_duty": "0440",
-   "depart": "04690",
-   "arrive": "04664",
-   "pool": "SW",
-   "members": [
-    {
-     "craft": "ET",
-     "name": "LANDGREBE,(NICHOLAS)",
-     "turn": "XX06",
-     "on_duty": "1800",
-     "off_duty": "0440"
-    },
-    {
-     "craft": "AE",
-     "name": "HARTMAN,(JAMES)",
-     "turn": "SW03",
-     "on_duty": "1800",
-     "off_duty": "0440"
-    },
-    {
-     "craft": "EN",
-     "name": "ROBERTS,(KIMBERLY)IFG",
-     "turn": "SW07",
-     "on_duty": "1800",
-     "off_duty": "0440"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "KK23",
-   "on_duty": "1800",
-   "off_duty": "0516",
-   "depart": "04690",
-   "arrive": "04690",
-   "pool": "YD",
-   "members": [
-    {
-     "craft": "FO",
-     "name": "CONLIN,(ERIC)P",
-     "turn": "YKAS23",
-     "on_duty": "1800",
-     "off_duty": "0516"
-    },
-    {
-     "craft": "EN",
-     "name": "HUDDLESTON,(KEITH)NQRD",
-     "turn": "YKAS23",
-     "on_duty": "1800",
-     "off_duty": "0516"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "DH04664T",
-   "on_duty": "1800",
-   "off_duty": null,
-   "depart": "04690",
-   "arrive": "04664",
-   "pool": "SW",
-   "members": [
-    {
-     "craft": "ET",
-     "name": "LANDGREBE,(NICHOLAS)",
-     "turn": "XX06",
-     "on_duty": "1800",
-     "off_duty": null
-    },
-    {
-     "craft": "AE",
-     "name": "HARTMAN,(JAMES)",
-     "turn": "SW03",
-     "on_duty": "1800",
-     "off_duty": null
-    },
-    {
-     "craft": "EN",
-     "name": "ROBERTS,(KIMBERLY)IFG",
-     "turn": "SW07",
-     "on_duty": "1800",
-     "off_duty": null
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "577-348",
-   "on_duty": "1725",
-   "off_duty": "0405",
-   "depart": "04640",
-   "arrive": "04617",
-   "pool": "DA",
-   "members": [
-    {
-     "craft": "CO",
-     "name": "HOFFMAN,(ALAN)BVAE",
-     "turn": "DA20",
-     "on_duty": "1725",
-     "off_duty": "0405"
-    },
-    {
-     "craft": "EN",
-     "name": "BERNDT,(JON)NQBVEN",
-     "turn": "MU01",
-     "on_duty": "1725",
-     "off_duty": "0405"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "RC71",
-   "on_duty": "1700",
-   "off_duty": "0419",
-   "depart": "04640",
-   "arrive": "04640",
-   "pool": "YD",
-   "members": [
-    {
-     "craft": "FO",
-     "name": "MCCULLOCH,(DAVE)NQRD",
-     "turn": "YDAS08",
-     "on_duty": "1700",
-     "off_duty": "0419"
-    },
-    {
-     "craft": "EN",
-     "name": "ZINKE,(GREG)NQRD",
-     "turn": "YDAS08",
-     "on_duty": "1700",
-     "off_duty": "0419"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "KK02",
-   "on_duty": "1600",
-   "off_duty": "0356",
-   "depart": "04690",
-   "arrive": "04690",
-   "pool": "YD",
-   "members": [
-    {
-     "craft": "FO",
-     "name": "BORUSHASKI,(SAM)ALL",
-     "turn": "YKAS02",
-     "on_duty": "1600",
-     "off_duty": "0356"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "K08 CP",
-   "on_duty": "1600",
-   "off_duty": null,
-   "depart": "04690",
-   "arrive": "04690",
-   "pool": "LO",
-   "members": [
-    {
-     "craft": "CO",
-     "name": "LONG,(ALEXANDER)P",
-     "turn": "OCPT08",
-     "on_duty": "1600",
-     "off_duty": null
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "280-20",
-   "on_duty": "1530",
-   "off_duty": "0025",
-   "depart": "04664",
-   "arrive": "04690",
-   "pool": "SW",
-   "members": [
-    {
-     "craft": "EN",
-     "name": "CASHATT,(DAKOTA)IFG",
-     "turn": "SW04",
-     "on_duty": "1530",
-     "off_duty": "0025"
-    },
-    {
-     "craft": "AE",
-     "name": "PATTERSON,(DELRON)BVAE",
-     "turn": "SW05",
-     "on_duty": "1530",
-     "off_duty": "0025"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "390-388",
-   "on_duty": "1520",
-   "off_duty": "0215",
-   "depart": "04617",
-   "arrive": "04640",
-   "pool": "DA",
-   "members": [
-    {
-     "craft": "CO",
-     "name": "ALLEY,(MARK)",
-     "turn": "DA23",
-     "on_duty": "1520",
-     "off_duty": "0215"
-    },
-    {
-     "craft": "EN",
-     "name": "HANK,(MATT)ALL",
-     "turn": "DA23",
-     "on_duty": "1520",
-     "off_duty": "0215"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "576-351",
-   "on_duty": "1450",
-   "off_duty": "2346",
-   "depart": "04617",
-   "arrive": "04640",
-   "pool": "DA",
-   "members": [
-    {
-     "craft": "CO",
-     "name": "DAU,(AUSTIN)BVAE",
-     "turn": "DA17",
-     "on_duty": "1450",
-     "off_duty": "2346"
-    },
-    {
-     "craft": "EN",
-     "name": "THOMAS,(EDWARD)QBV",
-     "turn": "DA15",
-     "on_duty": "1450",
-     "off_duty": "0010"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "357-260",
-   "on_duty": "1430",
-   "off_duty": "0355",
-   "depart": "04640",
-   "arrive": "04540",
-   "pool": "DA",
-   "members": [
-    {
-     "craft": "CO",
-     "name": "AKERS,(MATTHEW)QBVAE",
-     "turn": "DA12",
-     "on_duty": "1430",
-     "off_duty": "0355"
-    },
-    {
-     "craft": "EN",
-     "name": "FLYNN,(CASEY)QBV",
-     "turn": "DA20",
-     "on_duty": "1430",
-     "off_duty": "0355"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "261-22",
-   "on_duty": "1300",
-   "off_duty": "2150",
-   "depart": "04690",
-   "arrive": "04664",
-   "pool": "KA",
-   "members": [
-    {
-     "craft": "AE",
-     "name": "FULTZ,(CALEB)P@D",
-     "turn": "KA03",
-     "on_duty": "1300",
-     "off_duty": "2149"
-    },
-    {
-     "craft": "EN",
-     "name": "GOODELL,(SETH)P",
-     "turn": "KA02",
-     "on_duty": "1300",
-     "off_duty": "2150"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "577-348",
-   "on_duty": "1300",
-   "off_duty": "1900",
-   "depart": "04664",
-   "arrive": "04640",
-   "pool": "DA",
-   "members": [
-    {
-     "craft": "EN",
-     "name": "URMY,(PHIL)QBV@D",
-     "turn": "DA03",
-     "on_duty": "1300",
-     "off_duty": "1900"
-    },
-    {
-     "craft": "CO",
-     "name": "KING,(BILLY)QBV",
-     "turn": "DA06",
-     "on_duty": "1300",
-     "off_duty": "1900"
-    },
-    {
-     "craft": "ET",
-     "name": "GREEN,(DALTON)BV",
-     "turn": "XX06",
-     "on_duty": "1300",
-     "off_duty": "1900"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "K71-21",
-   "on_duty": "1300",
-   "off_duty": "2359",
-   "depart": "04640",
-   "arrive": "04640",
-   "pool": "LO",
-   "members": [
-    {
-     "craft": "CO",
-     "name": "OLSON,(ANDREW)QBVAE",
-     "turn": "ODVT71",
-     "on_duty": "1300",
-     "off_duty": "0010"
-    },
-    {
-     "craft": "EN",
-     "name": "GRUSZECZKA,(ED)NQ/RD",
-     "turn": "ODVT71",
-     "on_duty": "1300",
-     "off_duty": "2359"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "180-20 FM",
-   "on_duty": "1245",
-   "off_duty": "0045",
-   "depart": "04690",
-   "arrive": "04855",
-   "pool": "KA",
-   "members": [
-    {
-     "craft": "AE",
-     "name": "FRAKER,(TYLER)",
-     "turn": "MU01",
-     "on_duty": "1245",
-     "off_duty": "0045"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "261-21",
-   "on_duty": "1201",
-   "off_duty": "0001",
-   "depart": "04640",
-   "arrive": "04617",
-   "pool": "DA",
-   "members": [
-    {
-     "craft": "CO",
-     "name": "WOLF,(JOSHUA)ALL",
-     "turn": "DA19",
-     "on_duty": "1201",
-     "off_duty": "0001"
-    },
-    {
-     "craft": "EN",
-     "name": "SPERSTAD,(JOHN)QBV",
-     "turn": "DA04",
-     "on_duty": "1201",
-     "off_duty": "0001"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "253-19",
-   "on_duty": "1130",
-   "off_duty": "2355",
-   "depart": "04640",
-   "arrive": "04540",
-   "pool": "DA",
-   "members": [
-    {
-     "craft": "EN",
-     "name": "SEXTON,(SAM)BV@D",
-     "turn": "DA19",
-     "on_duty": "1130",
-     "off_duty": "2355"
-    },
-    {
-     "craft": "CO",
-     "name": "STRADLING,(DALLIN)QBV",
-     "turn": "DA22",
-     "on_duty": "1130",
-     "off_duty": "2355"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "DH04640T",
-   "on_duty": "1130",
-   "off_duty": "1432",
-   "depart": "04664",
-   "arrive": "04640",
-   "pool": "DA",
-   "members": [
-    {
-     "craft": "CO",
-     "name": "ELDRIDGE,(DYLAN)BVCO",
-     "turn": "DA25",
-     "on_duty": "1130",
-     "off_duty": "1430"
-    },
-    {
-     "craft": "EN",
-     "name": "KARGL,(ROB)BV",
-     "turn": "DA13",
-     "on_duty": "1130",
-     "off_duty": "1432"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "252-21",
-   "on_duty": "1045",
-   "off_duty": "1937",
-   "depart": "04640",
-   "arrive": "04664",
-   "pool": "DA",
-   "members": [
-    {
-     "craft": "EN",
-     "name": "HAUT,(MICHAEL)QBV@D",
-     "turn": "DA06",
-     "on_duty": "1045",
-     "off_duty": "1937"
-    },
-    {
-     "craft": "CO",
-     "name": "RECKNAGEL,(LUKE)BVAE",
-     "turn": "DA04",
-     "on_duty": "1045",
-     "off_duty": "1937"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "181-18 PL",
-   "on_duty": "1030",
-   "off_duty": "2200",
-   "depart": "04664",
-   "arrive": "04541",
-   "pool": "OB",
-   "members": [
-    {
-     "craft": "EN",
-     "name": "STEVENS,(DALTON)BVIFG",
-     "turn": "MU02",
-     "on_duty": "1030",
-     "off_duty": "2200"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "181-18",
-   "on_duty": "1030",
-   "off_duty": "2200",
-   "depart": "04664",
-   "arrive": "04541",
-   "pool": "OB",
-   "members": [
-    {
-     "craft": "CO",
-     "name": "CARAPIA,(JUAN)IFG",
-     "turn": "MU01",
-     "on_duty": "1030",
-     "off_duty": "2200"
-    },
-    {
-     "craft": "EN",
-     "name": "JACKMAN,(MATT)IFG",
-     "turn": "OB13",
-     "on_duty": "1030",
-     "off_duty": "2200"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "K73",
-   "on_duty": "0800",
-   "off_duty": "1825",
-   "depart": "04640",
-   "arrive": "04640",
-   "pool": "LO",
-   "members": [
-    {
-     "craft": "EN",
-     "name": "MERRELL,(CHARISE)BVCO@D",
-     "turn": "ODVT73",
-     "on_duty": "0800",
-     "off_duty": "1825"
-    },
-    {
-     "craft": "CO",
-     "name": "NEECE,(PHIL)NQRD",
-     "turn": "ODVT73",
-     "on_duty": "0800",
-     "off_duty": "1825"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "KK12",
-   "on_duty": "0800",
-   "off_duty": null,
-   "depart": "04690",
-   "arrive": "04690",
-   "pool": "YD",
-   "members": [
-    {
-     "craft": "ET",
-     "name": "HERREN,(BRANDON)P",
-     "turn": "YKAS12",
-     "on_duty": "0800",
-     "off_duty": null
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "KD70LCL",
-   "on_duty": "0700",
-   "off_duty": "1919",
-   "depart": "04640",
-   "arrive": "04640",
-   "pool": "LO",
-   "members": [
-    {
-     "craft": "EN",
-     "name": "WHITLEY,(CHRIS)BV",
-     "turn": "ODAT70",
-     "on_duty": "0700",
-     "off_duty": "1910"
-    },
-    {
-     "craft": "CO",
-     "name": "CLIFTON,(BRIAN)NQRD",
-     "turn": "ODAT70",
-     "on_duty": "0700",
-     "off_duty": "1919"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "280-20",
-   "on_duty": "0655",
-   "off_duty": "1530",
-   "depart": "04640",
-   "arrive": "04664",
-   "pool": "DA",
-   "members": [
-    {
-     "craft": "CO",
-     "name": "ONKEN,(WILLIAM)BVCO@D",
-     "turn": "DA03",
-     "on_duty": "0655",
-     "off_duty": "1530"
-    },
-    {
-     "craft": "EN",
-     "name": "DUYVEJONCK,(MARK)BV",
-     "turn": "DA18",
-     "on_duty": "0655",
-     "off_duty": "1530"
-    },
-    {
-     "craft": "TT",
-     "name": "WADDELL,(LARSAN)",
-     "turn": "XX08",
-     "on_duty": "0655",
-     "off_duty": "1430"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "180-20",
-   "on_duty": "0645",
-   "off_duty": "1535",
-   "depart": "04664",
-   "arrive": "04690",
-   "pool": "SW",
-   "members": [
-    {
-     "craft": "AE",
-     "name": "CLAPP,(JASON)IFGBV@D",
-     "turn": "SW06",
-     "on_duty": "0645",
-     "off_duty": "1535"
-    },
-    {
-     "craft": "EN",
-     "name": "LIENEMAN,(DENNIS)QUPIFG",
-     "turn": "SW05",
-     "on_duty": "0645",
-     "off_duty": "1535"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "KU81LCL",
-   "on_duty": "0630",
-   "off_duty": "1632",
-   "depart": "04649",
-   "arrive": "04649",
-   "pool": "LO",
-   "members": [
-    {
-     "craft": "CO",
-     "name": "DOWNEY,(ED)",
-     "turn": "OMTT81",
-     "on_duty": "0630",
-     "off_duty": "1630"
-    },
-    {
-     "craft": "EN",
-     "name": "RITTER,(RYAN)NQRD",
-     "turn": "OMTT81",
-     "on_duty": "0630",
-     "off_duty": "1632"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "357-260",
-   "on_duty": "0505",
-   "off_duty": "1616",
-   "depart": "04664",
-   "arrive": "04664",
-   "pool": "EW",
-   "members": [
-    {
-     "craft": "EN",
-     "name": "LAPOINT,(CAMERON)IFG",
-     "turn": "MU01",
-     "on_duty": "0505",
-     "off_duty": "1616"
-    },
-    {
-     "craft": "CO",
-     "name": "MOZQUEDA,(ERNESTO)*BV",
-     "turn": "MU01",
-     "on_duty": "0505",
-     "off_duty": "1616"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "RC70",
-   "on_duty": "0500",
-   "off_duty": "1608",
-   "depart": "04640",
-   "arrive": "04640",
-   "pool": "YD",
-   "members": [
-    {
-     "craft": "EN",
-     "name": "PARKER,(JERAD)QBV",
-     "turn": "YDAS07",
-     "on_duty": "0500",
-     "off_duty": "1608"
-    },
-    {
-     "craft": "FO",
-     "name": "CRUCIANI,(TONY)",
-     "turn": "YDAS07",
-     "on_duty": "0500",
-     "off_duty": "1457"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "577-348",
-   "on_duty": "0400",
-   "off_duty": "1332",
-   "depart": "04690",
-   "arrive": "04664",
-   "pool": "SW",
-   "members": [
-    {
-     "craft": "EN",
-     "name": "WARRENBURG,(CHRIS)@D",
-     "turn": "SW06",
-     "on_duty": "0400",
-     "off_duty": "1325"
-    },
-    {
-     "craft": "AE",
-     "name": "FIGUEROA,(CEDRIC)BV",
-     "turn": "MU02",
-     "on_duty": "0400",
-     "off_duty": "1325"
-    },
-    {
-     "craft": "ET",
-     "name": "CONWELL,(JOSHUA)",
-     "turn": "XX04",
-     "on_duty": "0400",
-     "off_duty": "1332"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "KK33",
-   "on_duty": "0400",
-   "off_duty": "1600",
-   "depart": "04690",
-   "arrive": "04690",
-   "pool": "YD",
-   "members": [
-    {
-     "craft": "FO",
-     "name": "JOHNSON,(JUSTIN)BN",
-     "turn": "YKAS33",
-     "on_duty": "0400",
-     "off_duty": "1600"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "KK01",
-   "on_duty": "0400",
-   "off_duty": "1500",
-   "depart": "04690",
-   "arrive": "04690",
-   "pool": "YD",
-   "members": [
-    {
-     "craft": "EN",
-     "name": "REESE,(MATT)P",
-     "turn": "YKAS01",
-     "on_duty": "0400",
-     "off_duty": "1500"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "853-210",
-   "on_duty": "0300",
-   "off_duty": "1055",
-   "depart": "04640",
-   "arrive": "04617",
-   "pool": "DA",
-   "members": [
-    {
-     "craft": "CO",
-     "name": "SELS,(DOUG)QBV",
-     "turn": "DA02",
-     "on_duty": "0300",
-     "off_duty": "1055"
-    },
-    {
-     "craft": "EN",
-     "name": "CADY,(AARON)ALL",
-     "turn": "DA02",
-     "on_duty": "0300",
-     "off_duty": "1055"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "181-18",
-   "on_duty": "0245",
-   "off_duty": "1122",
-   "depart": "04690",
-   "arrive": "04664",
-   "pool": "SW",
-   "members": [
-    {
-     "craft": "EN",
-     "name": "STANSBERRY,(CHANDLER)BVI",
-     "turn": "MU01",
-     "on_duty": "0245",
-     "off_duty": "1122"
-    },
-    {
-     "craft": "AE",
-     "name": "KEOMANIVONG,(SONNY)ALL",
-     "turn": "MU01",
-     "on_duty": "0245",
-     "off_duty": "1122"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "253-19",
-   "on_duty": "0225",
-   "off_duty": "1308",
-   "depart": "04664",
-   "arrive": "04640",
-   "pool": "DA",
-   "members": [
-    {
-     "craft": "EN",
-     "name": "HILLERY,(RYAN)QBV",
-     "turn": "DA26",
-     "on_duty": "0225",
-     "off_duty": "1225"
-    },
-    {
-     "craft": "CO",
-     "name": "MCCHANE,(MIKE)QBVAE",
-     "turn": "DA26",
-     "on_duty": "0225",
-     "off_duty": "1308"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "train": "180-20",
-   "on_duty": "0205",
-   "off_duty": "1316",
-   "depart": "04640",
-   "arrive": "04640",
-   "pool": "DA",
-   "members": [
-    {
-     "craft": "CO",
-     "name": "NEPTUNE,(TYLER)QBVAE",
-     "turn": "DA18",
-     "on_duty": "0205",
-     "off_duty": "1316"
-    },
-    {
-     "craft": "EN",
-     "name": "PIATZ,(FRANK)ALL",
-     "turn": "DA14",
-     "on_duty": "0205",
-     "off_duty": "1255"
     }
    ]
   }
