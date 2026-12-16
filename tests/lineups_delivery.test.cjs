@@ -236,9 +236,11 @@ test('saved-copy presentation uses capture age, not generation or fetch time', a
 test('release updates the cached loader and still bypasses the worker for public raw data', () => {
   const html = fs.readFileSync(path.join(__dirname, '../docs/index.html'), 'utf8');
   const sw = fs.readFileSync(path.join(__dirname, '../docs/service-worker.js'), 'utf8');
-  assert.match(html, /data_loader\.js\?v=4175/);
-  assert.match(html, /app\.js\?v=4175/);
-  assert.match(sw, /railcore-cpkc-worker-v4175/);
+  assert.match(html, /data_loader\.js\?v=4176/);
+  assert.match(html, /app\.js\?v=4176/);
+  assert.match(html, /weekly\.js\?v=4176/);
+  assert.match(sw, /railcore-cpkc-worker-v4176/);
+  assert.match(sw, /weekly\.js\?v=4176/);
   const handlers = {};
   const self = {location: new URL(SITE), addEventListener: (name, fn) => { handlers[name] = fn; }};
   vm.runInNewContext(sw, {self, URL});

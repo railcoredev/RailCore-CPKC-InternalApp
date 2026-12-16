@@ -58,13 +58,17 @@
               <div class="tile-title">Search</div>
               <div class="tile-sub" id="tileSubSearch">Anyone · any train — one box</div>
             </button>
-            <button class="tile" data-section="status">
-              <span class="tile-label">STATUS PAGE</span>
-              <span class="tile-sub" id="tileSubStatus">exec overview</span>
+            <button class="tile" data-section="bids">
+              <div class="tile-title">Bids</div>
+              <div class="tile-sub">Current · Next · By station</div>
             </button>
             <button class="tile" data-section="bookoffs">
               <div class="tile-title">Bookoffs</div>
               <div class="tile-sub" id="tileSubBookoffs">Who’s off · why · by terminal</div>
+            </button>
+            <button class="tile" data-section="status">
+              <span class="tile-label">STATUS PAGE</span>
+              <span class="tile-sub" id="tileSubStatus">exec overview</span>
             </button>
             <button class="tile" data-section="pay">
               <div class="tile-title">Pay</div>
@@ -322,16 +326,17 @@ Loading…
 
         <!-- FOOTER -->
         <footer class="app-footer">
-          RAILCORE CPKC WORKER APP · V4.10.21
+          RAILCORE CPKC WORKER APP · V4.10.22
         </footer>
       </section>
     </main>
   </div>
 
   <!-- DATA + APP LOGIC -->
-  <script src="data_loader.js?v=4175"></script>
+  <script src="data_loader.js?v=4176"></script>
   <script src="status_page.js?v=4162"></script>
-  <script src="app.js?v=4175"></script>
+  <script src="weekly.js?v=4176"></script>
+  <script src="app.js?v=4176"></script>
   <script>
     // Offline support + installability. Without this registration the
     // service worker never runs (gap present since v3.8).

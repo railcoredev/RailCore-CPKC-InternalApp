@@ -23,6 +23,7 @@ const SECTIONS = {
   notifications: { title: "NOTIFICATIONS", blocks: ["freshnessBar"] },
   refmenu:   { title: "REFERENCE",      blocks: ["refMenuBlock"] },
   pay:       { title: "PAY (PRIVATE)",  blocks: ["freshnessBar"] },
+  bids:      { title: "BIDS",           blocks: [] },
   rsa:       { title: "REMOTE RSA",     blocks: ["rsaBlock"] },
   mytrain:   { title: "MY TRAIN",       blocks: ["findBlock", "freshnessBar"] },
   lineups:   { title: "TRAIN LINEUPS",  blocks: ["stationBlock", "freshnessBar"] },
@@ -163,6 +164,7 @@ async function initApp() {
 
 function openSection(sectionId) {
   if (!SECTIONS[sectionId]) return;
+  if (currentSection === "bids") WeeklyAwards.close();
   currentSection = sectionId;
   showText();                 // table renderers opt back in per render
   window.scrollTo(0, 0);      // sections are their own page (V5)
@@ -185,6 +187,7 @@ function openSection(sectionId) {
 }
 
 function goHome() {
+  if (currentSection === "bids") WeeklyAwards.close();
   currentSection = null;
   window.scrollTo(0, 0);
   DOM.sectionPanel.classList.add("hidden");
@@ -211,6 +214,7 @@ function updateHomeTiles() {
     if (me && title) {
       title.textContent = me.name || "Me";
       const st = myStatusRows(me);
+      hotelRest(me, st.rows);
       const runarounds = visibleAlerts().filter((a) => a.type === "runaround_candidate").length;
       mt.textContent = "";
       mt.appendChild(kvRows(st.rows, BAND_COLORS[st.band]));
@@ -459,6 +463,9 @@ function renderCurrentView() {
     const r = renderMyTrainTable();
     if (r === null) return;
     text = r;
+  } else if (currentSection === "bids") {
+    WeeklyAwards.render();
+    return;
   } else if (currentSection === "pay") {
     renderPayView();   // async: fetches the PRIVATE feed, writes output itself
     return;
@@ -1932,6 +1939,7 @@ function renderMyTrainTable() {
     box.appendChild(head);
 
     const st = myStatusRows(me);
+    hotelRest(me, st.rows);
     box.appendChild(el("div", "table-title", "CURRENT STATUS"));
     box.appendChild(kvRows(st.rows, BAND_COLORS[st.band]));
 
