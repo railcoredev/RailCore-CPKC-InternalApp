@@ -1,7 +1,7 @@
 {
  "shared_crew_projection": {
   "model": "seats-v3",
-  "calculated_at": "2026-12-17T00:25:56.433501+00:00",
+  "calculated_at": "2026-12-17T00:33:41.624035+00:00",
   "policy_basis": "explicit_per_leg_calling_groups_and_candidate_eligibility",
   "trains": [
    {
@@ -24,8 +24,9 @@
       "captured_at": "2026-12-17T00:17:47.861137+00:00",
       "evidence": [
        "board:sched_20261216_181532:1_09",
-       "rest_calculated:2026-12-16T18:24:19",
+       "rest_calculated:2026-12-16T18:31:43",
        "basic_rest_10h",
+       "no_lineup_trains_for_pool_at_04664",
        "ticket:858-143:2026-12-15:04640->04664:EN:2026-12-16T01:15:00+00:00:2026-12-16T06:35:00+00:00:2026-12-16T13:43:09.784575+00:00"
       ],
       "call_before": null,
@@ -46,8 +47,9 @@
       "captured_at": "2026-12-17T00:17:47.861137+00:00",
       "evidence": [
        "board:sched_20261216_181532:1_09",
-       "rest_calculated:2026-12-16T18:24:19",
+       "rest_calculated:2026-12-16T18:31:43",
        "basic_rest_10h",
+       "no_lineup_trains_for_pool_at_04664",
        "ticket:858-143:2026-12-15:04640->04664:CO:2026-12-16T01:15:00+00:00:2026-12-16T06:35:00+00:00:2026-12-16T13:43:09.784575+00:00"
       ],
       "call_before": null,
@@ -666,7 +668,7 @@
       "captured_at": "2026-12-17T00:17:16.153575+00:00",
       "evidence": [
        "board:sched_20261216_181532:1_04",
-       "rest_calculated:2026-12-16T18:24:19",
+       "rest_calculated:2026-12-16T18:31:43",
        "junior_in_craft",
        "basic_rest_10h",
        "xtraboard_no_lineup_walk",
@@ -693,8 +695,9 @@
       "captured_at": "2026-12-17T00:17:58.569806+00:00",
       "evidence": [
        "board:sched_20261216_181532:1_11",
-       "rest_calculated:2026-12-16T18:24:19",
+       "rest_calculated:2026-12-16T18:31:43",
        "basic_rest_10h",
+       "no_lineup_trains_for_pool_at_04664",
        "ticket:781-13:2026-12-15:04664->04664:EN:2026-12-16T03:20:00+00:00:2026-12-16T13:30:00+00:00:2026-12-16T13:42:24.834242+00:00"
       ],
       "call_before": null,
@@ -715,8 +718,9 @@
       "captured_at": "2026-12-17T00:17:58.569806+00:00",
       "evidence": [
        "board:sched_20261216_181532:1_11",
-       "rest_calculated:2026-12-16T18:24:19",
+       "rest_calculated:2026-12-16T18:31:43",
        "basic_rest_10h",
+       "no_lineup_trains_for_pool_at_04664",
        "ticket:781-13:2026-12-15:04690->04664:ET:2026-12-15T20:00:00+00:00:2026-12-16T04:07:00+00:00:2026-12-16T04:13:21.016894+00:00"
       ],
       "call_before": null,
@@ -1344,7 +1348,7 @@
       "captured_at": "2026-12-17T00:18:06.541238+00:00",
       "evidence": [
        "board:sched_20261216_181532:1_12",
-       "rest_calculated:2026-12-16T18:24:19",
+       "rest_calculated:2026-12-16T18:31:43",
        "basic_rest_10h",
        "no_lineup_trains_for_pool_at_04690",
        "ticket:280-14:2026-12-15:04664->04690:EN:2026-12-15T23:00:00+00:00:2026-12-16T10:45:00+00:00:2026-12-16T13:42:08.799611+00:00"
@@ -1367,7 +1371,7 @@
       "captured_at": "2026-12-17T00:18:06.541238+00:00",
       "evidence": [
        "board:sched_20261216_181532:1_12",
-       "rest_calculated:2026-12-16T18:24:19",
+       "rest_calculated:2026-12-16T18:31:43",
        "basic_rest_10h",
        "no_lineup_trains_for_pool_at_04690",
        "ticket:280-14:2026-12-15:04664->04690:AE:2026-12-15T23:00:00+00:00:2026-12-16T10:40:00+00:00:2026-12-16T13:42:08.799611+00:00"
@@ -1390,7 +1394,7 @@
       "captured_at": "2026-12-17T00:18:06.541238+00:00",
       "evidence": [
        "board:sched_20261216_181532:1_12",
-       "rest_calculated:2026-12-16T18:24:19",
+       "rest_calculated:2026-12-16T18:31:43",
        "basic_rest_10h",
        "no_lineup_trains_for_pool_at_04690",
        "ticket:280-14:2026-12-15:04664->04690:ET:2026-12-15T23:00:00+00:00:2026-12-16T10:38:00+00:00:2026-12-16T13:42:08.799611+00:00"
@@ -1950,7 +1954,7 @@
       "captured_at": "2026-12-17T00:18:06.541238+00:00",
       "evidence": [
        "board:sched_20261216_181532:1_12",
-       "rest_calculated:2026-12-16T18:24:19",
+       "rest_calculated:2026-12-16T18:31:43",
        "basic_rest_10h",
        "no_lineup_trains_for_pool_at_04690",
        "ticket:252-15:2026-12-15:04664->04690:EN:2026-12-16T02:45:00+00:00:2026-12-16T14:15:00+00:00:2026-12-16T14:54:26.079894+00:00"
@@ -1973,7 +1977,7 @@
       "captured_at": "2026-12-17T00:18:06.541238+00:00",
       "evidence": [
        "board:sched_20261216_181532:1_12",
-       "rest_calculated:2026-12-16T18:24:19",
+       "rest_calculated:2026-12-16T18:31:43",
        "basic_rest_10h",
        "no_lineup_trains_for_pool_at_04690",
        "ticket:252-15:2026-12-15:04664->04690:AE:2026-12-16T02:45:00+00:00:2026-12-16T14:15:00+00:00:2026-12-16T14:54:26.079894+00:00"
@@ -2565,7 +2569,7 @@
       "captured_at": "2026-12-17T00:17:16.153575+00:00",
       "evidence": [
        "board:sched_20261216_181532:1_04",
-       "rest_calculated:2026-12-16T18:24:19",
+       "rest_calculated:2026-12-16T18:31:43",
        "basic_rest_10h",
        "xtraboard_no_lineup_walk",
        "rule:OT_EXTRA_ENGINEER_FALLBACK:2026-09-23.1:268493cf2cace765ae94f5bd81e6c5ab5eaed211ebc7c8182064f91010a6222c",
@@ -2591,7 +2595,7 @@
       "captured_at": "2026-12-17T00:18:24.174037+00:00",
       "evidence": [
        "board:sched_20261216_181532:2_04",
-       "rest_calculated:2026-12-16T18:24:19",
+       "rest_calculated:2026-12-16T18:31:43",
        "junior_in_craft",
        "board_blank_rest_observed:{\"board\": \"OTT SWITCHMAN XTRABRD POSITION\", \"captured_at\": \"2026-12-17T00:18:24.174037+00:00\", \"craft\": \"\", \"member\": \"ODINSON,(VIDAR)\", \"observed_at\": \"2026-12-17T00:18:24.174037+00:00\", \"run_id\": \"sched_20261216_181532\", \"station\": \"04664\", \"ticket\": \"261-10 RC\", \"ticket_date\": \"2026-12-09\", \"tie_up_at\": \"2026-12-10T16:15:00+00:00\", \"turn\": \"0004\"}",
        "rule:OT_EXTRA_CONDUCTOR_FALLBACK:2026-09-23.1:dcdc8e04c72273d00ab7cee4f36338d7e7ca7ff65dcfac032d79b5690206eb4b",
@@ -3265,8 +3269,9 @@
       "captured_at": "2026-12-17T00:17:58.569806+00:00",
       "evidence": [
        "board:sched_20261216_181532:1_11",
-       "rest_calculated:2026-12-16T18:24:19",
+       "rest_calculated:2026-12-16T18:31:43",
        "board_rest:2026-12-17T00:17:58.569806+00:00:C:\\CPKC DATA PROCESSOR\\ui_v2\\state\\runs\\sched_20261216_181532\\parsed\\crew_lineup.jsonl",
+       "no_lineup_trains_for_pool_at_04664",
        "ticket:261-17:2026-12-16:04690->04664:EN:2026-12-16T09:25:00+00:00:2026-12-16T21:00:00+00:00:2026-12-16T21:10:23.378201+00:00"
       ],
       "call_before": null,
@@ -3674,8 +3679,9 @@
       "captured_at": "2026-12-17T00:17:47.861137+00:00",
       "evidence": [
        "board:sched_20261216_181532:1_09",
-       "rest_calculated:2026-12-16T18:24:19",
+       "rest_calculated:2026-12-16T18:31:43",
        "board_rest:2026-12-17T00:17:47.861137+00:00:C:\\CPKC DATA PROCESSOR\\ui_v2\\state\\runs\\sched_20261216_181532\\parsed\\crew_lineup.jsonl",
+       "no_lineup_trains_for_pool_at_04664",
        "ticket:280-15:2026-12-16:04640->04664:EN:2026-12-16T11:15:00+00:00:2026-12-16T20:58:00+00:00:2026-12-16T22:08:40.048804+00:00"
       ],
       "call_before": null,
@@ -3696,8 +3702,9 @@
       "captured_at": "2026-12-17T00:17:47.861137+00:00",
       "evidence": [
        "board:sched_20261216_181532:1_09",
-       "rest_calculated:2026-12-16T18:24:19",
+       "rest_calculated:2026-12-16T18:31:43",
        "board_rest:2026-12-17T00:17:47.861137+00:00:C:\\CPKC DATA PROCESSOR\\ui_v2\\state\\runs\\sched_20261216_181532\\parsed\\crew_lineup.jsonl",
+       "no_lineup_trains_for_pool_at_04664",
        "ticket:280-15:2026-12-16:04640->04664:CO:2026-12-16T11:15:00+00:00:2026-12-16T21:00:00+00:00:2026-12-16T22:08:40.048804+00:00"
       ],
       "call_before": null,
@@ -4709,7 +4716,7 @@
       "captured_at": "2026-12-17T00:17:16.153575+00:00",
       "evidence": [
        "board:sched_20261216_181532:1_04",
-       "rest_calculated:2026-12-16T18:24:19",
+       "rest_calculated:2026-12-16T18:31:43",
        "basic_rest_10h",
        "xtraboard_no_lineup_walk",
        "rule:OT_EXTRA_ENGINEER_FALLBACK:2026-09-23.1:268493cf2cace765ae94f5bd81e6c5ab5eaed211ebc7c8182064f91010a6222c",
@@ -8501,7 +8508,7 @@
     ],
     "evidence": [
      "board:sched_20261216_181532:2_04",
-     "rest_calculated:2026-12-16T18:24:19",
+     "rest_calculated:2026-12-16T18:31:43",
      "basic_rest_10h",
      "xtraboard_no_lineup_walk",
      "rule:OT_EXTRA_CONDUCTOR_FALLBACK:2026-09-23.1:dcdc8e04c72273d00ab7cee4f36338d7e7ca7ff65dcfac032d79b5690206eb4b",
@@ -8542,7 +8549,7 @@
     ],
     "evidence": [
      "board:sched_20261216_181532:1_04",
-     "rest_calculated:2026-12-16T18:24:19",
+     "rest_calculated:2026-12-16T18:31:43",
      "basic_rest_10h",
      "xtraboard_no_lineup_walk",
      "rule:OT_EXTRA_ENGINEER_FALLBACK:2026-09-23.1:268493cf2cace765ae94f5bd81e6c5ab5eaed211ebc7c8182064f91010a6222c",
@@ -8579,8 +8586,9 @@
     "blocks_other_members": [],
     "evidence": [
      "board:sched_20261216_181532:1_11",
-     "rest_calculated:2026-12-16T18:24:19",
-     "board_rest:2026-12-17T00:17:58.569806+00:00:C:\\CPKC DATA PROCESSOR\\ui_v2\\state\\runs\\sched_20261216_181532\\parsed\\crew_lineup.jsonl"
+     "rest_calculated:2026-12-16T18:31:43",
+     "board_rest:2026-12-17T00:17:58.569806+00:00:C:\\CPKC DATA PROCESSOR\\ui_v2\\state\\runs\\sched_20261216_181532\\parsed\\crew_lineup.jsonl",
+     "no_lineup_trains_for_pool_at_04664"
     ],
     "status": "needs_evidence_review",
     "automatic_collection": false
@@ -8607,8 +8615,9 @@
     "blocks_other_members": [],
     "evidence": [
      "board:sched_20261216_181532:1_11",
-     "rest_calculated:2026-12-16T18:24:19",
-     "board_rest:2026-12-17T00:17:58.569806+00:00:C:\\CPKC DATA PROCESSOR\\ui_v2\\state\\runs\\sched_20261216_181532\\parsed\\crew_lineup.jsonl"
+     "rest_calculated:2026-12-16T18:31:43",
+     "board_rest:2026-12-17T00:17:58.569806+00:00:C:\\CPKC DATA PROCESSOR\\ui_v2\\state\\runs\\sched_20261216_181532\\parsed\\crew_lineup.jsonl",
+     "no_lineup_trains_for_pool_at_04664"
     ],
     "status": "needs_evidence_review",
     "automatic_collection": false
@@ -8640,7 +8649,7 @@
     "blocks_other_members": [],
     "evidence": [
      "board:sched_20261216_181532:1_04",
-     "rest_calculated:2026-12-16T18:24:19",
+     "rest_calculated:2026-12-16T18:31:43",
      "junior_in_craft",
      "board_rest:2026-12-17T00:17:16.153575+00:00:C:\\CPKC DATA PROCESSOR\\ui_v2\\state\\runs\\sched_20261216_181532\\parsed\\crew_lineup.jsonl",
      "xtraboard_no_lineup_walk",
@@ -8663,10 +8672,10 @@
  },
  "meta": {
   "collection_state": "active",
-  "collection_message": "Light sweep sched_20261216_181532.",
+  "collection_message": "Light sweep sched_20261216_182624.",
   "feed": "railcore_lineups",
   "feed_version": 1,
-  "generated_at": "2026-12-17T00:25:56+00:00",
+  "generated_at": "2026-12-17T00:33:41+00:00",
   "names_mode": "full",
   "source_runs": {
    "train_lineup": "sched_20261216_181532",
@@ -10566,8 +10575,8 @@
         "craft": "EN",
         "hos": {
          "band": "green",
-         "label": "6h 51m",
-         "minutes": 411
+         "label": "6h 44m",
+         "minutes": 404
         },
         "name": "CADY,(AARON)",
         "tags": [
@@ -10600,8 +10609,8 @@
         "craft": "CO",
         "hos": {
          "band": "green",
-         "label": "6h 51m",
-         "minutes": 411
+         "label": "6h 44m",
+         "minutes": 404
         },
         "name": "RECKNAGEL,(LUKE)",
         "tags": [
@@ -10622,8 +10631,8 @@
         "craft": "EN",
         "hos": {
          "band": "green",
-         "label": "7h 36m",
-         "minutes": 456
+         "label": "7h 29m",
+         "minutes": 449
         },
         "name": "RUSSELL,(DAN)"
        }
@@ -10653,8 +10662,8 @@
         "craft": "CO",
         "hos": {
          "band": "green",
-         "label": "7h 36m",
-         "minutes": 456
+         "label": "7h 29m",
+         "minutes": 449
         },
         "name": "BORUSHASKI,(GUNNAR)"
        }
@@ -10671,7 +10680,7 @@
        {
         "craft": "EN",
         "name": "HILLERY,(RYAN)",
-        "on_in": "0h 21m"
+        "on_in": "0h 14m"
        }
       ],
       "eng_crew_count": "0",
@@ -10698,7 +10707,7 @@
        {
         "craft": "CO",
         "name": "ALLEY,(MARK)",
-        "on_in": "0h 21m"
+        "on_in": "0h 14m"
        }
       ],
       "trn_crew_count": "0",
@@ -10778,8 +10787,8 @@
         "craft": "EN",
         "hos": {
          "band": "orange",
-         "label": "0h 36m",
-         "minutes": 36
+         "label": "0h 29m",
+         "minutes": 29
         },
         "name": "SEXTON,(JOHN)"
        }
@@ -10805,8 +10814,8 @@
         "craft": "B1",
         "hos": {
          "band": "yellow",
-         "label": "2h 31m",
-         "minutes": 151
+         "label": "2h 24m",
+         "minutes": 144
         },
         "name": "HASKE,(JUSTIN)"
        }
@@ -10819,8 +10828,8 @@
         "craft": "CO",
         "hos": {
          "band": "orange",
-         "label": "0h 36m",
-         "minutes": 36
+         "label": "0h 29m",
+         "minutes": 29
         },
         "name": "VINES,(VICTOR)"
        }
@@ -12261,8 +12270,9 @@
          "captured_at": "2026-12-17T00:17:47.861137+00:00",
          "evidence": [
           "board:sched_20261216_181532:1_09",
-          "rest_calculated:2026-12-16T18:24:19",
+          "rest_calculated:2026-12-16T18:31:43",
           "basic_rest_10h",
+          "no_lineup_trains_for_pool_at_04664",
           "ticket:858-143:2026-12-15:04640->04664:EN:2026-12-16T01:15:00+00:00:2026-12-16T06:35:00+00:00:2026-12-16T13:43:09.784575+00:00"
          ],
          "call_before": null,
@@ -12283,8 +12293,9 @@
          "captured_at": "2026-12-17T00:17:47.861137+00:00",
          "evidence": [
           "board:sched_20261216_181532:1_09",
-          "rest_calculated:2026-12-16T18:24:19",
+          "rest_calculated:2026-12-16T18:31:43",
           "basic_rest_10h",
+          "no_lineup_trains_for_pool_at_04664",
           "ticket:858-143:2026-12-15:04640->04664:CO:2026-12-16T01:15:00+00:00:2026-12-16T06:35:00+00:00:2026-12-16T13:43:09.784575+00:00"
          ],
          "call_before": null,
@@ -12891,9 +12902,9 @@
        {
         "craft": "EN",
         "hos": {
-         "band": "green",
-         "label": "4h 06m",
-         "minutes": 246
+         "band": "yellow",
+         "label": "3h 59m",
+         "minutes": 239
         },
         "name": "EAKINS,(JUSTIN)"
        }
@@ -12922,9 +12933,9 @@
        {
         "craft": "CO",
         "hos": {
-         "band": "green",
-         "label": "4h 06m",
-         "minutes": 246
+         "band": "yellow",
+         "label": "3h 59m",
+         "minutes": 239
         },
         "name": "WOLF,(JOSHUA)"
        }
@@ -12953,7 +12964,7 @@
          "captured_at": "2026-12-17T00:17:16.153575+00:00",
          "evidence": [
           "board:sched_20261216_181532:1_04",
-          "rest_calculated:2026-12-16T18:24:19",
+          "rest_calculated:2026-12-16T18:31:43",
           "junior_in_craft",
           "basic_rest_10h",
           "xtraboard_no_lineup_walk",
@@ -12980,8 +12991,9 @@
          "captured_at": "2026-12-17T00:17:58.569806+00:00",
          "evidence": [
           "board:sched_20261216_181532:1_11",
-          "rest_calculated:2026-12-16T18:24:19",
+          "rest_calculated:2026-12-16T18:31:43",
           "basic_rest_10h",
+          "no_lineup_trains_for_pool_at_04664",
           "ticket:781-13:2026-12-15:04664->04664:EN:2026-12-16T03:20:00+00:00:2026-12-16T13:30:00+00:00:2026-12-16T13:42:24.834242+00:00"
          ],
          "call_before": null,
@@ -13002,8 +13014,9 @@
          "captured_at": "2026-12-17T00:17:58.569806+00:00",
          "evidence": [
           "board:sched_20261216_181532:1_11",
-          "rest_calculated:2026-12-16T18:24:19",
+          "rest_calculated:2026-12-16T18:31:43",
           "basic_rest_10h",
+          "no_lineup_trains_for_pool_at_04664",
           "ticket:781-13:2026-12-15:04690->04664:ET:2026-12-15T20:00:00+00:00:2026-12-16T04:07:00+00:00:2026-12-16T04:13:21.016894+00:00"
          ],
          "call_before": null,
@@ -13620,8 +13633,8 @@
         "craft": "EN",
         "hos": {
          "band": "green",
-         "label": "10h 36m",
-         "minutes": 636
+         "label": "10h 29m",
+         "minutes": 629
         },
         "name": "LIENEMAN,(DENNIS)"
        },
@@ -13629,8 +13642,8 @@
         "craft": "AE",
         "hos": {
          "band": "green",
-         "label": "10h 36m",
-         "minutes": 636
+         "label": "10h 29m",
+         "minutes": 629
         },
         "name": "CLAPP,(JASON)"
        },
@@ -13638,8 +13651,8 @@
         "craft": "ET",
         "hos": {
          "band": "green",
-         "label": "10h 36m",
-         "minutes": 636
+         "label": "10h 29m",
+         "minutes": 629
         },
         "name": "CONWELL,(JOSHUA)"
        }
@@ -13689,7 +13702,7 @@
          "captured_at": "2026-12-17T00:17:16.153575+00:00",
          "evidence": [
           "board:sched_20261216_181532:1_04",
-          "rest_calculated:2026-12-16T18:24:19",
+          "rest_calculated:2026-12-16T18:31:43",
           "basic_rest_10h",
           "xtraboard_no_lineup_walk",
           "rule:OT_EXTRA_ENGINEER_FALLBACK:2026-09-23.1:268493cf2cace765ae94f5bd81e6c5ab5eaed211ebc7c8182064f91010a6222c",
@@ -13715,7 +13728,7 @@
          "captured_at": "2026-12-17T00:18:24.174037+00:00",
          "evidence": [
           "board:sched_20261216_181532:2_04",
-          "rest_calculated:2026-12-16T18:24:19",
+          "rest_calculated:2026-12-16T18:31:43",
           "junior_in_craft",
           "board_blank_rest_observed:{\"board\": \"OTT SWITCHMAN XTRABRD POSITION\", \"captured_at\": \"2026-12-17T00:18:24.174037+00:00\", \"craft\": \"\", \"member\": \"ODINSON,(VIDAR)\", \"observed_at\": \"2026-12-17T00:18:24.174037+00:00\", \"run_id\": \"sched_20261216_181532\", \"station\": \"04664\", \"ticket\": \"261-10 RC\", \"ticket_date\": \"2026-12-09\", \"tie_up_at\": \"2026-12-10T16:15:00+00:00\", \"turn\": \"0004\"}",
           "rule:OT_EXTRA_CONDUCTOR_FALLBACK:2026-09-23.1:dcdc8e04c72273d00ab7cee4f36338d7e7ca7ff65dcfac032d79b5690206eb4b",
@@ -14419,8 +14432,9 @@
          "captured_at": "2026-12-17T00:17:58.569806+00:00",
          "evidence": [
           "board:sched_20261216_181532:1_11",
-          "rest_calculated:2026-12-16T18:24:19",
+          "rest_calculated:2026-12-16T18:31:43",
           "board_rest:2026-12-17T00:17:58.569806+00:00:C:\\CPKC DATA PROCESSOR\\ui_v2\\state\\runs\\sched_20261216_181532\\parsed\\crew_lineup.jsonl",
+          "no_lineup_trains_for_pool_at_04664",
           "ticket:261-17:2026-12-16:04690->04664:EN:2026-12-16T09:25:00+00:00:2026-12-16T21:00:00+00:00:2026-12-16T21:10:23.378201+00:00"
          ],
          "call_before": null,
@@ -14858,8 +14872,9 @@
          "captured_at": "2026-12-17T00:17:47.861137+00:00",
          "evidence": [
           "board:sched_20261216_181532:1_09",
-          "rest_calculated:2026-12-16T18:24:19",
+          "rest_calculated:2026-12-16T18:31:43",
           "board_rest:2026-12-17T00:17:47.861137+00:00:C:\\CPKC DATA PROCESSOR\\ui_v2\\state\\runs\\sched_20261216_181532\\parsed\\crew_lineup.jsonl",
+          "no_lineup_trains_for_pool_at_04664",
           "ticket:280-15:2026-12-16:04640->04664:EN:2026-12-16T11:15:00+00:00:2026-12-16T20:58:00+00:00:2026-12-16T22:08:40.048804+00:00"
          ],
          "call_before": null,
@@ -14880,8 +14895,9 @@
          "captured_at": "2026-12-17T00:17:47.861137+00:00",
          "evidence": [
           "board:sched_20261216_181532:1_09",
-          "rest_calculated:2026-12-16T18:24:19",
+          "rest_calculated:2026-12-16T18:31:43",
           "board_rest:2026-12-17T00:17:47.861137+00:00:C:\\CPKC DATA PROCESSOR\\ui_v2\\state\\runs\\sched_20261216_181532\\parsed\\crew_lineup.jsonl",
+          "no_lineup_trains_for_pool_at_04664",
           "ticket:280-15:2026-12-16:04640->04664:CO:2026-12-16T11:15:00+00:00:2026-12-16T21:00:00+00:00:2026-12-16T22:08:40.048804+00:00"
          ],
          "call_before": null,
@@ -15537,7 +15553,7 @@
        {
         "craft": "EN",
         "name": "WEST,(TAYLOR)",
-        "on_in": "0h 36m"
+        "on_in": "0h 29m"
        }
       ],
       "eng_crew_count": "0",
@@ -15564,7 +15580,7 @@
        {
         "craft": "CO",
         "name": "CARAPIA,(JUAN)",
-        "on_in": "0h 36m"
+        "on_in": "0h 29m"
        }
       ],
       "trn_crew_count": "0",
@@ -15591,7 +15607,7 @@
          "captured_at": "2026-12-17T00:17:16.153575+00:00",
          "evidence": [
           "board:sched_20261216_181532:1_04",
-          "rest_calculated:2026-12-16T18:24:19",
+          "rest_calculated:2026-12-16T18:31:43",
           "basic_rest_10h",
           "xtraboard_no_lineup_walk",
           "rule:OT_EXTRA_ENGINEER_FALLBACK:2026-09-23.1:268493cf2cace765ae94f5bd81e6c5ab5eaed211ebc7c8182064f91010a6222c",
@@ -18354,7 +18370,7 @@
          "captured_at": "2026-12-17T00:18:06.541238+00:00",
          "evidence": [
           "board:sched_20261216_181532:1_12",
-          "rest_calculated:2026-12-16T18:24:19",
+          "rest_calculated:2026-12-16T18:31:43",
           "basic_rest_10h",
           "no_lineup_trains_for_pool_at_04690",
           "ticket:280-14:2026-12-15:04664->04690:EN:2026-12-15T23:00:00+00:00:2026-12-16T10:45:00+00:00:2026-12-16T13:42:08.799611+00:00"
@@ -18377,7 +18393,7 @@
          "captured_at": "2026-12-17T00:18:06.541238+00:00",
          "evidence": [
           "board:sched_20261216_181532:1_12",
-          "rest_calculated:2026-12-16T18:24:19",
+          "rest_calculated:2026-12-16T18:31:43",
           "basic_rest_10h",
           "no_lineup_trains_for_pool_at_04690",
           "ticket:280-14:2026-12-15:04664->04690:AE:2026-12-15T23:00:00+00:00:2026-12-16T10:40:00+00:00:2026-12-16T13:42:08.799611+00:00"
@@ -18400,7 +18416,7 @@
          "captured_at": "2026-12-17T00:18:06.541238+00:00",
          "evidence": [
           "board:sched_20261216_181532:1_12",
-          "rest_calculated:2026-12-16T18:24:19",
+          "rest_calculated:2026-12-16T18:31:43",
           "basic_rest_10h",
           "no_lineup_trains_for_pool_at_04690",
           "ticket:280-14:2026-12-15:04664->04690:ET:2026-12-15T23:00:00+00:00:2026-12-16T10:38:00+00:00:2026-12-16T13:42:08.799611+00:00"
@@ -18979,8 +18995,8 @@
         "craft": "EN",
         "hos": {
          "band": "green",
-         "label": "7h 41m",
-         "minutes": 461
+         "label": "7h 34m",
+         "minutes": 454
         },
         "name": "WARRENBURG,(CHRIS)"
        },
@@ -18988,8 +19004,8 @@
         "craft": "AE",
         "hos": {
          "band": "green",
-         "label": "7h 41m",
-         "minutes": 461
+         "label": "7h 34m",
+         "minutes": 454
         },
         "name": "COMSTOCK,(JUSTYCE)"
        }
@@ -19099,7 +19115,7 @@
          "captured_at": "2026-12-17T00:18:06.541238+00:00",
          "evidence": [
           "board:sched_20261216_181532:1_12",
-          "rest_calculated:2026-12-16T18:24:19",
+          "rest_calculated:2026-12-16T18:31:43",
           "basic_rest_10h",
           "no_lineup_trains_for_pool_at_04690",
           "ticket:252-15:2026-12-15:04664->04690:EN:2026-12-16T02:45:00+00:00:2026-12-16T14:15:00+00:00:2026-12-16T14:54:26.079894+00:00"
@@ -19122,7 +19138,7 @@
          "captured_at": "2026-12-17T00:18:06.541238+00:00",
          "evidence": [
           "board:sched_20261216_181532:1_12",
-          "rest_calculated:2026-12-16T18:24:19",
+          "rest_calculated:2026-12-16T18:31:43",
           "basic_rest_10h",
           "no_lineup_trains_for_pool_at_04690",
           "ticket:252-15:2026-12-15:04664->04690:AE:2026-12-16T02:45:00+00:00:2026-12-16T14:15:00+00:00:2026-12-16T14:54:26.079894+00:00"
@@ -22026,7 +22042,7 @@
   "board_count": 11,
   "boards": [
    {
-    "age_seconds": 396,
+    "age_seconds": 837,
     "captured_at": "2026-12-17T00:17:16.153575+00:00",
     "label": "OTTUMWA ENG XTRA BRD",
     "menu_path": "1_04",
@@ -22055,7 +22071,7 @@
       "ushr": "",
       "rest_state": "on_board",
       "rest_until": "2026-12-16T08:04",
-      "rest_calculated_at": "2026-12-16T18:24:19",
+      "rest_calculated_at": "2026-12-16T18:31:43",
       "rest_board": "OTTUMWA ENG XTRA BRD POSITION",
       "rest_evidence": [
        "junior_in_craft",
@@ -22086,7 +22102,7 @@
       "ushr": "",
       "rest_state": "on_board",
       "rest_until": "2026-12-16T11:56",
-      "rest_calculated_at": "2026-12-16T18:24:19",
+      "rest_calculated_at": "2026-12-16T18:31:43",
       "rest_board": "OTTUMWA ENG XTRA BRD POSITION",
       "rest_evidence": [
        "basic_rest_10h",
@@ -22116,7 +22132,7 @@
       "ushr": "",
       "rest_state": "on_board",
       "rest_until": "2026-12-16T12:35",
-      "rest_calculated_at": "2026-12-16T18:24:19",
+      "rest_calculated_at": "2026-12-16T18:31:43",
       "rest_board": "OTTUMWA ENG XTRA BRD POSITION",
       "rest_evidence": [
        "basic_rest_10h",
@@ -22146,7 +22162,7 @@
       "ushr": "",
       "rest_state": "on_board",
       "rest_until": "2026-12-16T17:33",
-      "rest_calculated_at": "2026-12-16T18:24:19",
+      "rest_calculated_at": "2026-12-16T18:31:43",
       "rest_board": "OTTUMWA ENG XTRA BRD POSITION",
       "rest_evidence": [
        "basic_rest_10h",
@@ -22176,7 +22192,7 @@
       "ushr": "",
       "rest_state": "resting",
       "rest_until": "2026-12-17T01:10",
-      "rest_calculated_at": "2026-12-16T18:24:19",
+      "rest_calculated_at": "2026-12-16T18:31:43",
       "rest_board": "OTTUMWA ENG XTRA BRD POSITION",
       "rest_evidence": [
        "board_rest:2026-12-17T00:17:16.153575+00:00:C:\\CPKC DATA PROCESSOR\\ui_v2\\state\\runs\\sched_20261216_181532\\parsed\\crew_lineup.jsonl",
@@ -22206,7 +22222,7 @@
       "ushr": "",
       "rest_state": "on_board",
       "rest_until": null,
-      "rest_calculated_at": "2026-12-16T18:24:19",
+      "rest_calculated_at": "2026-12-16T18:31:43",
       "rest_board": "OTTUMWA ENG XTRA BRD POSITION",
       "rest_evidence": [
        "junior_in_craft",
@@ -22236,7 +22252,7 @@
       "ushr": "",
       "rest_state": "resting",
       "rest_until": "2026-12-17T02:52",
-      "rest_calculated_at": "2026-12-16T18:24:19",
+      "rest_calculated_at": "2026-12-16T18:31:43",
       "rest_board": "OTTUMWA ENG XTRA BRD POSITION",
       "rest_evidence": [
        "junior_in_craft",
@@ -22252,7 +22268,7 @@
     "subdistrict": "OT"
    },
    {
-    "age_seconds": 385,
+    "age_seconds": 827,
     "captured_at": "2026-12-17T00:17:26.457075+00:00",
     "label": "OB POOLS IN OTT TURN ORDER",
     "menu_path": "1_05",
@@ -22446,7 +22462,7 @@
     "subdistrict": "OT"
    },
    {
-    "age_seconds": 380,
+    "age_seconds": 822,
     "captured_at": "2026-12-17T00:17:31.707320+00:00",
     "label": "OB POOLS IN OTT POSITION",
     "menu_path": "1_06",
@@ -22475,10 +22491,11 @@
       "ushr": "",
       "rest_state": "on_board",
       "rest_until": "2026-12-16T17:22",
-      "rest_calculated_at": "2026-12-16T18:24:19",
+      "rest_calculated_at": "2026-12-16T18:31:43",
       "rest_board": "OB POOLS IN OTT POSITION",
       "rest_evidence": [
-       "basic_rest_10h"
+       "basic_rest_10h",
+       "no_lineup_trains_for_pool_at_04664"
       ]
      }
     ],
@@ -22489,7 +22506,7 @@
     "subdistrict": "OT"
    },
    {
-    "age_seconds": 375,
+    "age_seconds": 816,
     "captured_at": "2026-12-17T00:17:37.144987+00:00",
     "label": "OB POOLS IN BVL POSITION",
     "menu_path": "1_07",
@@ -22502,7 +22519,7 @@
     "subdistrict": "OT"
    },
    {
-    "age_seconds": 369,
+    "age_seconds": 811,
     "captured_at": "2026-12-17T00:17:42.521818+00:00",
     "label": "OB POOLS IN IMS POSITION",
     "menu_path": "1_08",
@@ -22515,7 +22532,7 @@
     "subdistrict": "OT"
    },
    {
-    "age_seconds": 364,
+    "age_seconds": 805,
     "captured_at": "2026-12-17T00:17:47.861137+00:00",
     "label": "DA POOLS IN OTT POSITION",
     "menu_path": "1_09",
@@ -22544,10 +22561,11 @@
       "ushr": "",
       "rest_state": "on_board",
       "rest_until": "2026-12-16T10:35",
-      "rest_calculated_at": "2026-12-16T18:24:19",
+      "rest_calculated_at": "2026-12-16T18:31:43",
       "rest_board": "DA POOLS IN OTT POSITION",
       "rest_evidence": [
-       "basic_rest_10h"
+       "basic_rest_10h",
+       "no_lineup_trains_for_pool_at_04664"
       ]
      },
      {
@@ -22573,10 +22591,11 @@
       "ushr": "",
       "rest_state": "on_board",
       "rest_until": "2026-12-16T10:35",
-      "rest_calculated_at": "2026-12-16T18:24:19",
+      "rest_calculated_at": "2026-12-16T18:31:43",
       "rest_board": "DA POOLS IN OTT POSITION",
       "rest_evidence": [
-       "basic_rest_10h"
+       "basic_rest_10h",
+       "no_lineup_trains_for_pool_at_04664"
       ]
      },
      {
@@ -22602,10 +22621,11 @@
       "ushr": "0058",
       "rest_state": "resting",
       "rest_until": "2026-12-17T00:58",
-      "rest_calculated_at": "2026-12-16T18:24:19",
+      "rest_calculated_at": "2026-12-16T18:31:43",
       "rest_board": "DA POOLS IN OTT POSITION",
       "rest_evidence": [
-       "board_rest:2026-12-17T00:17:47.861137+00:00:C:\\CPKC DATA PROCESSOR\\ui_v2\\state\\runs\\sched_20261216_181532\\parsed\\crew_lineup.jsonl"
+       "board_rest:2026-12-17T00:17:47.861137+00:00:C:\\CPKC DATA PROCESSOR\\ui_v2\\state\\runs\\sched_20261216_181532\\parsed\\crew_lineup.jsonl",
+       "no_lineup_trains_for_pool_at_04664"
       ]
      },
      {
@@ -22631,10 +22651,11 @@
       "ushr": "0106",
       "rest_state": "resting",
       "rest_until": "2026-12-17T01:00",
-      "rest_calculated_at": "2026-12-16T18:24:19",
+      "rest_calculated_at": "2026-12-16T18:31:43",
       "rest_board": "DA POOLS IN OTT POSITION",
       "rest_evidence": [
-       "board_rest:2026-12-17T00:17:47.861137+00:00:C:\\CPKC DATA PROCESSOR\\ui_v2\\state\\runs\\sched_20261216_181532\\parsed\\crew_lineup.jsonl"
+       "board_rest:2026-12-17T00:17:47.861137+00:00:C:\\CPKC DATA PROCESSOR\\ui_v2\\state\\runs\\sched_20261216_181532\\parsed\\crew_lineup.jsonl",
+       "no_lineup_trains_for_pool_at_04664"
       ]
      }
     ],
@@ -22645,7 +22666,7 @@
     "subdistrict": "OT"
    },
    {
-    "age_seconds": 359,
+    "age_seconds": 800,
     "captured_at": "2026-12-17T00:17:53.203317+00:00",
     "label": "KA POOLS IN OTT POSITION",
     "menu_path": "1_10",
@@ -22658,7 +22679,7 @@
     "subdistrict": "OT"
    },
    {
-    "age_seconds": 353,
+    "age_seconds": 795,
     "captured_at": "2026-12-17T00:17:58.569806+00:00",
     "label": "SW POOLS IN OTT POSITION",
     "menu_path": "1_11",
@@ -22687,10 +22708,11 @@
       "ushr": "0100",
       "rest_state": "resting",
       "rest_until": "2026-12-17T01:00",
-      "rest_calculated_at": "2026-12-16T18:24:19",
+      "rest_calculated_at": "2026-12-16T18:31:43",
       "rest_board": "SW POOLS IN OTT POSITION",
       "rest_evidence": [
-       "board_rest:2026-12-17T00:17:58.569806+00:00:C:\\CPKC DATA PROCESSOR\\ui_v2\\state\\runs\\sched_20261216_181532\\parsed\\crew_lineup.jsonl"
+       "board_rest:2026-12-17T00:17:58.569806+00:00:C:\\CPKC DATA PROCESSOR\\ui_v2\\state\\runs\\sched_20261216_181532\\parsed\\crew_lineup.jsonl",
+       "no_lineup_trains_for_pool_at_04664"
       ]
      },
      {
@@ -22716,10 +22738,11 @@
       "ushr": "",
       "rest_state": "on_board",
       "rest_until": "2026-12-16T17:30",
-      "rest_calculated_at": "2026-12-16T18:24:19",
+      "rest_calculated_at": "2026-12-16T18:31:43",
       "rest_board": "SW POOLS IN OTT POSITION",
       "rest_evidence": [
-       "basic_rest_10h"
+       "basic_rest_10h",
+       "no_lineup_trains_for_pool_at_04664"
       ]
      },
      {
@@ -22745,10 +22768,11 @@
       "ushr": "",
       "rest_state": "on_board",
       "rest_until": "2026-12-16T08:07",
-      "rest_calculated_at": "2026-12-16T18:24:19",
+      "rest_calculated_at": "2026-12-16T18:31:43",
       "rest_board": "SW POOLS IN OTT POSITION",
       "rest_evidence": [
-       "basic_rest_10h"
+       "basic_rest_10h",
+       "no_lineup_trains_for_pool_at_04664"
       ]
      },
      {
@@ -22775,7 +22799,7 @@
       "ushr": "",
       "rest_state": "working",
       "rest_until": null,
-      "rest_calculated_at": "2026-12-16T18:24:19",
+      "rest_calculated_at": "2026-12-16T18:31:43",
       "rest_board": "SW POOLS IN OTT POSITION",
       "rest_evidence": [
        "currently_on_duty"
@@ -22804,10 +22828,11 @@
       "ushr": "0254",
       "rest_state": "resting",
       "rest_until": "2026-12-17T02:54",
-      "rest_calculated_at": "2026-12-16T18:24:19",
+      "rest_calculated_at": "2026-12-16T18:31:43",
       "rest_board": "SW POOLS IN OTT POSITION",
       "rest_evidence": [
-       "board_rest:2026-12-17T00:17:58.569806+00:00:C:\\CPKC DATA PROCESSOR\\ui_v2\\state\\runs\\sched_20261216_181532\\parsed\\crew_lineup.jsonl"
+       "board_rest:2026-12-17T00:17:58.569806+00:00:C:\\CPKC DATA PROCESSOR\\ui_v2\\state\\runs\\sched_20261216_181532\\parsed\\crew_lineup.jsonl",
+       "no_lineup_trains_for_pool_at_04664"
       ]
      },
      {
@@ -22833,10 +22858,11 @@
       "ushr": "1932",
       "rest_state": "resting",
       "rest_until": "2026-12-16T19:30",
-      "rest_calculated_at": "2026-12-16T18:24:19",
+      "rest_calculated_at": "2026-12-16T18:31:43",
       "rest_board": "SW POOLS IN OTT POSITION",
       "rest_evidence": [
-       "board_rest:2026-12-17T00:17:58.569806+00:00:C:\\CPKC DATA PROCESSOR\\ui_v2\\state\\runs\\sched_20261216_181532\\parsed\\crew_lineup.jsonl"
+       "board_rest:2026-12-17T00:17:58.569806+00:00:C:\\CPKC DATA PROCESSOR\\ui_v2\\state\\runs\\sched_20261216_181532\\parsed\\crew_lineup.jsonl",
+       "no_lineup_trains_for_pool_at_04664"
       ]
      }
     ],
@@ -22847,7 +22873,7 @@
     "subdistrict": "OT"
    },
    {
-    "age_seconds": 345,
+    "age_seconds": 787,
     "captured_at": "2026-12-17T00:18:06.541238+00:00",
     "label": "SW POOLS IN KC POSITION",
     "menu_path": "1_12",
@@ -22876,7 +22902,7 @@
       "ushr": "",
       "rest_state": "on_board",
       "rest_until": "2026-12-16T14:45",
-      "rest_calculated_at": "2026-12-16T18:24:19",
+      "rest_calculated_at": "2026-12-16T18:31:43",
       "rest_board": "SW POOLS IN KC  POSITION",
       "rest_evidence": [
        "basic_rest_10h",
@@ -22906,7 +22932,7 @@
       "ushr": "",
       "rest_state": "on_board",
       "rest_until": "2026-12-16T14:40",
-      "rest_calculated_at": "2026-12-16T18:24:19",
+      "rest_calculated_at": "2026-12-16T18:31:43",
       "rest_board": "SW POOLS IN KC  POSITION",
       "rest_evidence": [
        "basic_rest_10h",
@@ -22936,7 +22962,7 @@
       "ushr": "",
       "rest_state": "on_board",
       "rest_until": "2026-12-16T14:38",
-      "rest_calculated_at": "2026-12-16T18:24:19",
+      "rest_calculated_at": "2026-12-16T18:31:43",
       "rest_board": "SW POOLS IN KC  POSITION",
       "rest_evidence": [
        "basic_rest_10h",
@@ -22966,7 +22992,7 @@
       "ushr": "",
       "rest_state": "on_board",
       "rest_until": "2026-12-16T18:15",
-      "rest_calculated_at": "2026-12-16T18:24:19",
+      "rest_calculated_at": "2026-12-16T18:31:43",
       "rest_board": "SW POOLS IN KC  POSITION",
       "rest_evidence": [
        "basic_rest_10h",
@@ -22996,7 +23022,7 @@
       "ushr": "",
       "rest_state": "on_board",
       "rest_until": "2026-12-16T18:15",
-      "rest_calculated_at": "2026-12-16T18:24:19",
+      "rest_calculated_at": "2026-12-16T18:31:43",
       "rest_board": "SW POOLS IN KC  POSITION",
       "rest_evidence": [
        "basic_rest_10h",
@@ -23011,7 +23037,7 @@
     "subdistrict": "OT"
    },
    {
-    "age_seconds": 337,
+    "age_seconds": 779,
     "captured_at": "2026-12-17T00:18:14.597514+00:00",
     "label": "SW POOLS IN DA POSITION",
     "menu_path": "1_13",
@@ -23024,7 +23050,7 @@
     "subdistrict": "OT"
    },
    {
-    "age_seconds": 328,
+    "age_seconds": 769,
     "captured_at": "2026-12-17T00:18:24.174037+00:00",
     "label": "OTT SWITCHMAN XTRA BRD",
     "menu_path": "2_04",
@@ -23053,7 +23079,7 @@
       "ushr": "",
       "rest_state": "on_board",
       "rest_until": null,
-      "rest_calculated_at": "2026-12-16T18:24:19",
+      "rest_calculated_at": "2026-12-16T18:31:43",
       "rest_board": "OTT SWITCHMAN XTRABRD POSITION",
       "rest_evidence": [
        "junior_in_craft",
@@ -23083,7 +23109,7 @@
       "ushr": "",
       "rest_state": "on_board",
       "rest_until": "2026-12-16T17:30",
-      "rest_calculated_at": "2026-12-16T18:24:19",
+      "rest_calculated_at": "2026-12-16T18:31:43",
       "rest_board": "OTT SWITCHMAN XTRABRD POSITION",
       "rest_evidence": [
        "basic_rest_10h",
@@ -23113,7 +23139,7 @@
       "ushr": "",
       "rest_state": "resting",
       "rest_until": "2026-12-16T19:30",
-      "rest_calculated_at": "2026-12-16T18:24:19",
+      "rest_calculated_at": "2026-12-16T18:31:43",
       "rest_board": "OTT SWITCHMAN XTRABRD POSITION",
       "rest_evidence": [
        "junior_in_craft",
