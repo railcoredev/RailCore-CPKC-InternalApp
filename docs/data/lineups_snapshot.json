@@ -1,7 +1,7 @@
 {
  "shared_crew_projection": {
   "model": "seats-v3",
-  "calculated_at": "2026-12-28T03:19:20.286699+00:00",
+  "calculated_at": "2026-12-28T03:21:05.781002+00:00",
   "policy_basis": "explicit_per_leg_calling_groups_and_candidate_eligibility",
   "trains": [],
   "rules_applied": [
@@ -1077,10 +1077,10 @@
  },
  "meta": {
   "collection_state": "awaiting_login",
-  "collection_message": "Awaiting login after session loss.",
+  "collection_message": "Session lost; checking login and terminal launch. Collection has not resumed.",
   "feed": "railcore_lineups",
   "feed_version": 1,
-  "generated_at": "2026-12-28T03:19:20+00:00",
+  "generated_at": "2026-12-28T03:21:05+00:00",
   "names_mode": "full",
   "source_runs": {
    "train_lineup": "sched_20261227_205510",
@@ -3253,7 +3253,7 @@
        {
         "craft": "EN",
         "name": "THOMAS,(EDWARD)",
-        "on_in": "1h 41m"
+        "on_in": "1h 39m"
        }
       ],
       "hours_in_future": "",
@@ -3280,7 +3280,7 @@
        {
         "craft": "CO",
         "name": "HOWARD,(MATTHEW)",
-        "on_in": "1h 41m"
+        "on_in": "1h 39m"
        }
       ]
      },
@@ -3382,8 +3382,8 @@
         "craft": "EN",
         "hos": {
          "band": "green",
-         "label": "11h 06m",
-         "minutes": 666
+         "label": "11h 04m",
+         "minutes": 664
         },
         "name": "EAKINS,(JUSTIN)"
        }
@@ -3413,8 +3413,8 @@
         "craft": "CO",
         "hos": {
          "band": "green",
-         "label": "11h 06m",
-         "minutes": 666
+         "label": "11h 04m",
+         "minutes": 664
         },
         "name": "BROWN,(BENJAMIN)"
        }
@@ -3431,7 +3431,7 @@
        {
         "craft": "EN",
         "name": "SINDT,(STEVEN)",
-        "on_in": "0h 56m"
+        "on_in": "0h 54m"
        }
       ],
       "eng_crew_count": "0",
@@ -3458,7 +3458,7 @@
        {
         "craft": "CO",
         "name": "ALLEY,(MARK)",
-        "on_in": "0h 56m"
+        "on_in": "0h 54m"
        }
       ],
       "trn_crew_count": "0",
@@ -3623,7 +3623,7 @@
        {
         "craft": "EN",
         "name": "STROPES,(THOMAS)",
-        "on_in": "0h 21m",
+        "on_in": "0h 19m",
         "tags": [
          "CT"
         ]
@@ -3653,7 +3653,7 @@
        {
         "craft": "CO",
         "name": "ROBINSON,(SHERRON)",
-        "on_in": "0h 21m",
+        "on_in": "0h 19m",
         "tags": [
          "CT"
         ]
@@ -4877,7 +4877,7 @@
        {
         "craft": "EN",
         "name": "MCBRIDE,(KELTON)",
-        "on_in": "1h 31m"
+        "on_in": "1h 29m"
        }
       ],
       "eng_crew_count": "0",
@@ -4904,7 +4904,7 @@
        {
         "craft": "CO",
         "name": "POOLE,(TREVOR)",
-        "on_in": "1h 31m"
+        "on_in": "1h 29m"
        }
       ],
       "trn_crew_count": "0",
@@ -4920,8 +4920,8 @@
         "craft": "EN",
         "hos": {
          "band": "green",
-         "label": "10h 26m",
-         "minutes": 626
+         "label": "10h 24m",
+         "minutes": 624
         },
         "name": "BURROUGHS,(CHARLES)"
        }
@@ -4951,8 +4951,8 @@
         "craft": "CO",
         "hos": {
          "band": "green",
-         "label": "10h 26m",
-         "minutes": 626
+         "label": "10h 24m",
+         "minutes": 624
         },
         "name": "RECKNAGEL,(LUKE)"
        }
@@ -4970,8 +4970,8 @@
         "craft": "EN",
         "hos": {
          "band": "green",
-         "label": "7h 41m",
-         "minutes": 461
+         "label": "7h 39m",
+         "minutes": 459
         },
         "name": "HATFIELD,(JARROD)"
        },
@@ -4979,8 +4979,8 @@
         "craft": "AE",
         "hos": {
          "band": "green",
-         "label": "7h 41m",
-         "minutes": 461
+         "label": "7h 39m",
+         "minutes": 459
         },
         "name": "BOER,(BRANDON)"
        },
@@ -4988,8 +4988,8 @@
         "craft": "ET",
         "hos": {
          "band": "green",
-         "label": "7h 41m",
-         "minutes": 461
+         "label": "7h 39m",
+         "minutes": 459
         },
         "name": "CONWELL,(JOSHUA)"
        }
@@ -5028,8 +5028,8 @@
         "craft": "EN",
         "hos": {
          "band": "green",
-         "label": "10h 41m",
-         "minutes": 641
+         "label": "10h 39m",
+         "minutes": 639
         },
         "name": "RISH,(LUCUS)"
        },
@@ -5037,8 +5037,8 @@
         "craft": "AE",
         "hos": {
          "band": "green",
-         "label": "10h 41m",
-         "minutes": 641
+         "label": "10h 39m",
+         "minutes": 639
         },
         "name": "STONEHOUSE,(ZACH)"
        },
@@ -5046,8 +5046,8 @@
         "craft": "ET",
         "hos": {
          "band": "green",
-         "label": "10h 41m",
-         "minutes": 641
+         "label": "10h 39m",
+         "minutes": 639
         },
         "name": "MURPHY,(ADAM)"
        }
@@ -5085,12 +5085,12 @@
        {
         "craft": "EN",
         "name": "LINEBAUGH,(MATT)",
-        "on_in": "1h 26m"
+        "on_in": "1h 24m"
        },
        {
         "craft": "AE",
         "name": "NELSON,(GARRET)",
-        "on_in": "1h 26m"
+        "on_in": "1h 24m"
        }
       ],
       "eng_crew_count": "0",
@@ -6092,7 +6092,7 @@
        {
         "craft": "AE",
         "name": "KILGORE,(JONATHAN)",
-        "on_in": "0h 27m",
+        "on_in": "0h 25m",
         "tags": [
          "recrew"
         ]
@@ -7513,7 +7513,7 @@
   "board_count": 11,
   "boards": [
    {
-    "age_seconds": 1331,
+    "age_seconds": 1434,
     "captured_at": "2026-12-28T02:56:48.802899+00:00",
     "label": "OTTUMWA ENG XTRA BRD",
     "menu_path": "1_04",
@@ -7542,7 +7542,7 @@
       "ushr": "",
       "rest_state": "resting",
       "rest_until": "2026-12-28T00:35",
-      "rest_calculated_at": "2026-12-27T21:19:04",
+      "rest_calculated_at": "2026-12-27T21:20:47",
       "rest_board": "OTTUMWA ENG XTRA BRD POSITION",
       "rest_evidence": [
        "board_mtod",
@@ -7577,7 +7577,7 @@
     }
    },
    {
-    "age_seconds": 1324,
+    "age_seconds": 1427,
     "captured_at": "2026-12-28T02:56:56.274274+00:00",
     "label": "OB POOLS IN OTT TURN ORDER",
     "menu_path": "1_05",
@@ -7727,7 +7727,7 @@
     "subdistrict": "OT"
    },
    {
-    "age_seconds": 1318,
+    "age_seconds": 1421,
     "captured_at": "2026-12-28T02:57:01.886479+00:00",
     "label": "OB POOLS IN OTT POSITION",
     "menu_path": "1_06",
@@ -7740,7 +7740,7 @@
     "subdistrict": "OT"
    },
    {
-    "age_seconds": 1313,
+    "age_seconds": 1416,
     "captured_at": "2026-12-28T02:57:06.941358+00:00",
     "label": "OB POOLS IN BVL POSITION",
     "menu_path": "1_07",
@@ -7753,7 +7753,7 @@
     "subdistrict": "OT"
    },
    {
-    "age_seconds": 1308,
+    "age_seconds": 1411,
     "captured_at": "2026-12-28T02:57:11.997898+00:00",
     "label": "OB POOLS IN IMS POSITION",
     "menu_path": "1_08",
@@ -7766,7 +7766,7 @@
     "subdistrict": "OT"
    },
    {
-    "age_seconds": 1301,
+    "age_seconds": 1404,
     "captured_at": "2026-12-28T02:57:19.484894+00:00",
     "label": "DA POOLS IN OTT POSITION",
     "menu_path": "1_09",
@@ -7795,7 +7795,7 @@
       "ushr": "",
       "rest_state": "on_board",
       "rest_until": "2026-12-27T17:14",
-      "rest_calculated_at": "2026-12-27T21:19:04",
+      "rest_calculated_at": "2026-12-27T21:20:47",
       "rest_board": "DA POOLS IN OTT POSITION",
       "rest_evidence": [
        "basic_rest_10h"
@@ -7836,7 +7836,7 @@
       "ushr": "",
       "rest_state": "on_board",
       "rest_until": "2026-12-27T17:15",
-      "rest_calculated_at": "2026-12-27T21:19:04",
+      "rest_calculated_at": "2026-12-27T21:20:47",
       "rest_board": "DA POOLS IN OTT POSITION",
       "rest_evidence": [
        "basic_rest_10h"
@@ -7877,7 +7877,7 @@
       "ushr": "",
       "rest_state": "on_board",
       "rest_until": "2026-12-27T20:00",
-      "rest_calculated_at": "2026-12-27T21:19:04",
+      "rest_calculated_at": "2026-12-27T21:20:47",
       "rest_board": "DA POOLS IN OTT POSITION",
       "rest_evidence": [
        "basic_rest_10h"
@@ -7918,7 +7918,7 @@
       "ushr": "",
       "rest_state": "on_board",
       "rest_until": "2026-12-27T20:00",
-      "rest_calculated_at": "2026-12-27T21:19:04",
+      "rest_calculated_at": "2026-12-27T21:20:47",
       "rest_board": "DA POOLS IN OTT POSITION",
       "rest_evidence": [
        "basic_rest_10h"
@@ -7959,7 +7959,7 @@
       "ushr": "",
       "rest_state": "on_board",
       "rest_until": "2026-12-27T20:35",
-      "rest_calculated_at": "2026-12-27T21:19:04",
+      "rest_calculated_at": "2026-12-27T21:20:47",
       "rest_board": "DA POOLS IN OTT POSITION",
       "rest_evidence": [
        "basic_rest_10h"
@@ -8000,7 +8000,7 @@
       "ushr": "",
       "rest_state": "availability_unknown",
       "rest_until": null,
-      "rest_calculated_at": "2026-12-27T21:19:04",
+      "rest_calculated_at": "2026-12-27T21:20:47",
       "rest_board": "DA POOLS IN OTT POSITION",
       "rest_evidence": [
        "fra_6_starts",
@@ -8043,7 +8043,7 @@
       "ushr": "0100",
       "rest_state": "resting",
       "rest_until": "2026-12-28T01:00",
-      "rest_calculated_at": "2026-12-27T21:19:04",
+      "rest_calculated_at": "2026-12-27T21:20:47",
       "rest_board": "DA POOLS IN OTT POSITION",
       "rest_evidence": [
        "board_mtod"
@@ -8084,7 +8084,7 @@
       "ushr": "0100",
       "rest_state": "resting",
       "rest_until": "2026-12-28T01:00",
-      "rest_calculated_at": "2026-12-27T21:19:04",
+      "rest_calculated_at": "2026-12-27T21:20:47",
       "rest_board": "DA POOLS IN OTT POSITION",
       "rest_evidence": [
        "board_mtod"
@@ -8110,7 +8110,7 @@
     "subdistrict": "OT"
    },
    {
-    "age_seconds": 1296,
+    "age_seconds": 1399,
     "captured_at": "2026-12-28T02:57:24.533720+00:00",
     "label": "KA POOLS IN OTT POSITION",
     "menu_path": "1_10",
@@ -8123,7 +8123,7 @@
     "subdistrict": "OT"
    },
    {
-    "age_seconds": 1290,
+    "age_seconds": 1393,
     "captured_at": "2026-12-28T02:57:30.509117+00:00",
     "label": "SW POOLS IN OTT POSITION",
     "menu_path": "1_11",
@@ -8152,7 +8152,7 @@
       "ushr": "1122",
       "rest_state": "resting",
       "rest_until": "2026-12-28T11:22",
-      "rest_calculated_at": "2026-12-27T21:19:04",
+      "rest_calculated_at": "2026-12-27T21:20:47",
       "rest_board": "SW POOLS IN OTT POSITION",
       "rest_evidence": [
        "board_mtod"
@@ -8193,7 +8193,7 @@
       "ushr": "0033",
       "rest_state": "resting",
       "rest_until": "2026-12-28T00:33",
-      "rest_calculated_at": "2026-12-27T21:19:04",
+      "rest_calculated_at": "2026-12-27T21:20:47",
       "rest_board": "SW POOLS IN OTT POSITION",
       "rest_evidence": [
        "board_mtod"
@@ -8234,7 +8234,7 @@
       "ushr": "",
       "rest_state": "annual_vacation",
       "rest_until": null,
-      "rest_calculated_at": "2026-12-27T21:19:04",
+      "rest_calculated_at": "2026-12-27T21:20:47",
       "rest_board": "SW POOLS IN OTT POSITION",
       "rest_evidence": [
        "annual_vacation",
@@ -8264,7 +8264,7 @@
       "ushr": "1122",
       "rest_state": "resting",
       "rest_until": "2026-12-28T11:22",
-      "rest_calculated_at": "2026-12-27T21:19:04",
+      "rest_calculated_at": "2026-12-27T21:20:47",
       "rest_board": "SW POOLS IN OTT POSITION",
       "rest_evidence": [
        "board_mtod"
@@ -8290,7 +8290,7 @@
     "subdistrict": "OT"
    },
    {
-    "age_seconds": 1282,
+    "age_seconds": 1385,
     "captured_at": "2026-12-28T02:57:38.017930+00:00",
     "label": "SW POOLS IN KC POSITION",
     "menu_path": "1_12",
@@ -8319,7 +8319,7 @@
       "ushr": "",
       "rest_state": "on_board",
       "rest_until": "2026-12-27T16:55",
-      "rest_calculated_at": "2026-12-27T21:19:04",
+      "rest_calculated_at": "2026-12-27T21:20:47",
       "rest_board": "SW POOLS IN KC  POSITION",
       "rest_evidence": [
        "basic_rest_10h"
@@ -8360,7 +8360,7 @@
       "ushr": "",
       "rest_state": "on_board",
       "rest_until": "2026-12-27T16:55",
-      "rest_calculated_at": "2026-12-27T21:19:04",
+      "rest_calculated_at": "2026-12-27T21:20:47",
       "rest_board": "SW POOLS IN KC  POSITION",
       "rest_evidence": [
        "basic_rest_10h"
@@ -8401,7 +8401,7 @@
       "ushr": "0430",
       "rest_state": "resting",
       "rest_until": "2026-12-28T04:30",
-      "rest_calculated_at": "2026-12-27T21:19:04",
+      "rest_calculated_at": "2026-12-27T21:20:47",
       "rest_board": "SW POOLS IN KC  POSITION",
       "rest_evidence": [
        "board_mtod"
@@ -8442,7 +8442,7 @@
       "ushr": "0430",
       "rest_state": "resting",
       "rest_until": "2026-12-28T04:30",
-      "rest_calculated_at": "2026-12-27T21:19:04",
+      "rest_calculated_at": "2026-12-27T21:20:47",
       "rest_board": "SW POOLS IN KC  POSITION",
       "rest_evidence": [
        "board_mtod"
@@ -8468,7 +8468,7 @@
     "subdistrict": "OT"
    },
    {
-    "age_seconds": 1275,
+    "age_seconds": 1378,
     "captured_at": "2026-12-28T02:57:45.526610+00:00",
     "label": "SW POOLS IN DA POSITION",
     "menu_path": "1_13",
@@ -8481,7 +8481,7 @@
     "subdistrict": "OT"
    },
    {
-    "age_seconds": 1266,
+    "age_seconds": 1369,
     "captured_at": "2026-12-28T02:57:54.337847+00:00",
     "label": "OTT SWITCHMAN XTRA BRD",
     "menu_path": "2_04",
@@ -8510,7 +8510,7 @@
       "ushr": "",
       "rest_state": "on_board",
       "rest_until": "2026-12-27T15:22",
-      "rest_calculated_at": "2026-12-27T21:19:04",
+      "rest_calculated_at": "2026-12-27T21:20:47",
       "rest_board": "OTT SWITCHMAN XTRABRD POSITION",
       "rest_evidence": [
        "basic_rest_10h",
@@ -29028,8 +29028,8 @@
    "since": "2026-12-27",
    "time": "20:39",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:41.930596+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -29060,8 +29060,8 @@
    "since": "2026-12-26",
    "time": "04:54",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:41.930596+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -29076,8 +29076,8 @@
    "since": "2026-12-26",
    "time": "16:26",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:31.006173+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -29092,8 +29092,8 @@
    "since": "2026-12-26",
    "time": "04:33",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:41.930596+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -29108,8 +29108,8 @@
    "since": "2026-12-16",
    "time": "13:04",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:41.930596+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -29124,8 +29124,8 @@
    "since": "2026-12-26",
    "time": "04:55",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:31.006173+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -29140,8 +29140,8 @@
    "since": "2026-10-20",
    "time": "11:54",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:31.006173+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -29156,8 +29156,8 @@
    "since": "2026-12-22",
    "time": "04:58",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:41.930596+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -29236,8 +29236,8 @@
    "since": "2026-12-27",
    "time": "00:01",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:31.006173+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -29284,8 +29284,8 @@
    "since": "2026-12-07",
    "time": "21:35",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:41.930596+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -29316,8 +29316,8 @@
    "since": "2026-12-26",
    "time": "00:01",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:31.006173+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -29348,8 +29348,8 @@
    "since": "2026-12-26",
    "time": "00:01",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:41.930596+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -29364,8 +29364,8 @@
    "since": "2026-12-26",
    "time": "00:01",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:41.930596+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -29428,8 +29428,8 @@
    "since": "2026-12-27",
    "time": "00:29",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:31.006173+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -29444,8 +29444,8 @@
    "since": "2026-11-28",
    "time": "16:46",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:31.006173+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -29460,8 +29460,8 @@
    "since": "2026-12-26",
    "time": "01:25",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:31.006173+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -29492,8 +29492,8 @@
    "since": "2026-08-30",
    "time": "14:24",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:31.006173+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -29508,8 +29508,8 @@
    "since": "2026-12-27",
    "time": "13:09",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:41.930596+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -29524,8 +29524,8 @@
    "since": "2026-12-21",
    "time": "00:01",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:52.851683+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -29540,8 +29540,8 @@
    "since": "2026-12-01",
    "time": "10:34",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:31.006173+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -29556,8 +29556,8 @@
    "since": "2026-10-17",
    "time": "20:38",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:31.006173+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -29588,8 +29588,8 @@
    "since": "2026-12-26",
    "time": "00:01",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:31.006173+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -29604,8 +29604,8 @@
    "since": "2026-12-26",
    "time": "00:01",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:41.930596+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -29620,8 +29620,8 @@
    "since": "2026-12-27",
    "time": "00:01",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:31.006173+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -29652,8 +29652,8 @@
    "since": "2026-12-26",
    "time": "02:10",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:31.006173+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -29684,8 +29684,8 @@
    "since": "2026-12-24",
    "time": "12:59",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:41.930596+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -29732,8 +29732,8 @@
    "since": "2026-12-21",
    "time": "00:01",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:52.851683+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -29748,8 +29748,8 @@
    "since": "2026-12-27",
    "time": "16:53",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:41.930596+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -29764,8 +29764,8 @@
    "since": "2026-12-25",
    "time": "22:41",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:41.930596+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -29796,8 +29796,8 @@
    "since": "2026-11-13",
    "time": "12:11",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:31.006173+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -29812,8 +29812,8 @@
    "since": "2026-12-26",
    "time": "20:54",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:41.930596+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -29828,8 +29828,8 @@
    "since": "2026-12-27",
    "time": "12:48",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:31.006173+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -29844,8 +29844,8 @@
    "since": "2026-12-25",
    "time": "22:41",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:41.930596+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -29876,8 +29876,8 @@
    "since": "2026-12-21",
    "time": "00:01",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:52.851683+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -29908,8 +29908,8 @@
    "since": "2026-12-26",
    "time": "00:01",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:33.438900+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -29924,8 +29924,8 @@
    "since": "2026-12-25",
    "time": "21:49",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:41.930596+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -29956,8 +29956,8 @@
    "since": "2026-10-02",
    "time": "14:24",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:33.438900+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -29972,8 +29972,8 @@
    "since": "2026-12-26",
    "time": "19:06",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:33.438900+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -29988,8 +29988,8 @@
    "since": "2026-12-25",
    "time": "15:26",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:33.438900+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -30036,8 +30036,8 @@
    "since": "2026-12-26",
    "time": "00:01",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:33.438900+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -30052,8 +30052,8 @@
    "since": "2026-12-26",
    "time": "00:01",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:33.438900+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -30068,8 +30068,8 @@
    "since": "2026-12-27",
    "time": "11:11",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:33.438900+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -30100,8 +30100,8 @@
    "since": "2026-12-26",
    "time": "20:53",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:44.363735+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -30116,8 +30116,8 @@
    "since": "2026-12-09",
    "time": "03:48",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:33.438900+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -30132,8 +30132,8 @@
    "since": "2026-12-26",
    "time": "04:52",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:44.363735+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -30148,8 +30148,8 @@
    "since": "2026-12-27",
    "time": "05:26",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:44.363735+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -30180,8 +30180,8 @@
    "since": "2026-12-27",
    "time": "00:28",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:33.438900+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -30212,8 +30212,8 @@
    "since": "2026-12-21",
    "time": "00:01",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:52.851683+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -30228,8 +30228,8 @@
    "since": "2026-12-27",
    "time": "05:22",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:33.438900+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -30244,8 +30244,8 @@
    "since": "2026-12-27",
    "time": "13:11",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:44.363735+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -30276,8 +30276,8 @@
    "since": "2026-12-27",
    "time": "00:01",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:44.363735+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -30292,8 +30292,8 @@
    "since": "2026-12-27",
    "time": "16:53",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:33.438900+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -30308,8 +30308,8 @@
    "since": "2026-12-21",
    "time": "00:01",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:52.851683+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -30324,8 +30324,8 @@
    "since": "2026-12-26",
    "time": "00:01",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:33.438900+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -30356,8 +30356,8 @@
    "since": "2026-12-27",
    "time": "00:01",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:33.438900+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -30372,8 +30372,8 @@
    "since": "2026-12-27",
    "time": "13:34",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:44.363735+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -30420,8 +30420,8 @@
    "since": "2026-12-21",
    "time": "00:01",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:52.851683+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -30452,8 +30452,8 @@
    "since": "2026-12-26",
    "time": "14:06",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:33.438900+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -30468,8 +30468,8 @@
    "since": "2026-12-27",
    "time": "00:30",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:44.363735+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -30484,8 +30484,8 @@
    "since": "2026-12-27",
    "time": "05:23",
    "terminal": "DA",
-   "carryover": false,
-   "stale": false,
+   "carryover": true,
+   "stale": true,
    "captured_at": "2026-12-28T02:59:44.363735+00:00",
    "source_run": "sched_20261227_205510",
    "inquiry_subdistrict": "DA",
@@ -30502,7 +30502,7 @@
     "craft": "AE",
     "captured_at": "2026-12-28T02:59:37.684005+00:00",
     "run_id": "sched_20261227_205510",
-    "stale": false,
+    "stale": true,
     "incomplete_newer_capture": false
    },
    {
@@ -30510,7 +30510,7 @@
     "craft": "CO",
     "captured_at": "2026-12-28T02:59:44.363735+00:00",
     "run_id": "sched_20261227_205510",
-    "stale": false,
+    "stale": true,
     "incomplete_newer_capture": false
    },
    {
@@ -30518,7 +30518,7 @@
     "craft": "EN",
     "captured_at": "2026-12-28T02:59:33.438900+00:00",
     "run_id": "sched_20261227_205510",
-    "stale": false,
+    "stale": true,
     "incomplete_newer_capture": false
    },
    {
@@ -30526,7 +30526,7 @@
     "craft": "ET",
     "captured_at": "2026-12-28T02:59:48.605868+00:00",
     "run_id": "sched_20261227_205510",
-    "stale": false,
+    "stale": true,
     "incomplete_newer_capture": false
    },
    {
@@ -30534,7 +30534,7 @@
     "craft": "TT",
     "captured_at": "2026-12-28T02:59:52.851683+00:00",
     "run_id": "sched_20261227_205510",
-    "stale": false,
+    "stale": true,
     "incomplete_newer_capture": false
    },
    {
