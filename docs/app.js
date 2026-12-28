@@ -2399,6 +2399,7 @@ async function sendRsaCode(c) {
 // the login, the entry field sits ON TOP of every page -- title, code
 // field, send. Appears with the need, leaves when the login moves on.
 function updateRsaFloat() {
+  if (window.rsaBar) return window.rsaBar.production(window.LOGIN_STATUS);
   const ls = window.LOGIN_STATUS;
   const need = ls && ["rsa_wait", "code_rejected", "session_expired"].includes(ls.stage);
   let box = document.getElementById("rsaFloat");

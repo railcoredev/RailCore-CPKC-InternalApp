@@ -1,4 +1,4 @@
-// Optional, one-shot CMA test in Remote RSA. No background polling or automatic routing.
+// Shared, one-shot CMA test transport. Never reads or posts production codes.
 (() => {
   "use strict";
   const input = document.getElementById("rsaCode");
@@ -45,18 +45,8 @@
     input.disabled = submit.disabled = true;
     status.textContent = message;
   }
-  toggle.onclick = async () => {
-    stop("");
-    result.textContent = "";
-    active = !active;
-    normal.disabled = normal.hidden = active;
-    submit.hidden = !active;
-    input.type = active ? "password" : originalType;
-    toggle.textContent = active ? "Back to production" : "Check CMA test";
-    if (!active) { input.disabled = false; return; }
-    toggle.disabled = true;
-    status.textContent = "Checking isolated CMA test…";
-    try {
+  let attempted = "";
+  async function current() {
       const response = await fetch(api + "current.json", {
         headers: headers(), cache:"no-store", redirect:"error", signal:AbortSignal.timeout(10000)
       });
@@ -70,7 +60,44 @@
       const expires = info.expires * 1000;
       const left = expires - Date.now();
       if (!Number.isSafeInteger(expires) || left < 5000 || left > 245000 || key.algorithm.modulusLength !== 2048) throw Error();
-      prompt = {key,id,expires};
+      return {key,id,expires};
+  }
+  async function deliver(target,payload) {
+    if (!target || attempted === target.id) throw Error();
+    attempted = target.id;
+    const enc = new TextEncoder();
+    try {
+      if ((await current()).id !== target.id) throw Error();
+      const box = await crypto.subtle.encrypt({name:"RSA-OAEP",label:enc.encode(target.id)},target.key,payload);
+      if (Date.now() >= target.expires) throw Error();
+      const response = await fetch(api + target.id + ".enc", {
+        method:"PUT",headers:headers(),redirect:"error",signal:AbortSignal.timeout(12000),
+        body:JSON.stringify({message:"Encrypted CMA test reply",
+          content:btoa(String.fromCharCode(...new Uint8Array(box)))})
+      });
+      if (response.status !== 201) throw Error();
+    } finally { payload.fill(0); }
+  }
+  window.cmaApproval = Object.freeze({current, deliver,
+    used: id => id === attempted, manual: () => active});
+  toggle.onclick = async () => {
+    stop("");
+    result.textContent = "";
+    active = !active;
+    window.rsaBar?.render();
+    normal.disabled = normal.hidden = active;
+    submit.hidden = !active;
+    input.type = active ? "password" : originalType;
+    toggle.textContent = active ? "Back to production" : "Check CMA test";
+    if (!active) { input.disabled = false; return; }
+    toggle.disabled = true;
+    status.textContent = "Checking isolated CMA test…";
+    try {
+      const target = await current();
+      const {id,expires} = target;
+      const left = expires-Date.now();
+      if (attempted === id) throw Error();
+      prompt = target;
       status.textContent = "EXPERIMENTAL · Isolated CMA test " + id.slice(0,10).toUpperCase() +
         ". Match this ID before entering a fresh code above.";
       input.disabled = submit.disabled = false;
@@ -92,14 +119,7 @@
     stop("Sending only to the isolated test…");
     toggle.disabled = true;
     try {
-      const box = await crypto.subtle.encrypt({name:"RSA-OAEP",label:enc.encode(target.id)},target.key,payload);
-      if (Date.now() >= target.expires) throw Error();
-      const response = await fetch(api + target.id + ".enc", {
-        method:"PUT",headers:headers(),redirect:"error",signal:AbortSignal.timeout(12000),
-        body:JSON.stringify({message:"Encrypted CMA test reply",
-          content:btoa(String.fromCharCode(...new Uint8Array(box)))})
-      });
-      if (response.status !== 201) throw Error();
+      await deliver(target,payload);
       status.textContent = "Encrypted reply sent to CMA test. Login not yet confirmed.";
     } catch (_) {
       stop("Test delivery unconfirmed. Do not resend. Production was not used.");
