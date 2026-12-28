@@ -19,8 +19,6 @@
       #rsaFloat button:disabled,#rsaFloat input:disabled{opacity:.55}
       #rsaFloat [data-drag]{flex:1;min-width:0;touch-action:none;cursor:grab;user-select:none;
         padding:8px 0;line-height:1.25;font-weight:700}
-      #rsaFloat [data-choices]{margin-bottom:8px}
-      #rsaFloat [data-choices] button{flex:1}
       #rsaFloat input{flex:1;width:100%;min-width:0;font-size:16px}
       #rsaFloat [role=status]{margin-top:8px;color:#c8bed9;font-size:.875rem;overflow-wrap:anywhere}
       #rsaFloat [data-submit]{margin-top:8px;flex-wrap:wrap}
@@ -31,10 +29,6 @@
       <div data-drag title="Drag to move the RSA bar">⠿ <span></span></div>
       <button type="button" data-dock>Dock</button>
     </div>
-    <div class="rsaRow" data-choices hidden>
-      <button type="button" data-prod>Production</button>
-      <button type="button" data-lab>CMA test</button>
-    </div>
     <div class="rsaRow" data-submit>
       <input type="password" aria-label="RSA code" inputmode="numeric" maxlength="8"
         autocomplete="one-time-code" placeholder="6–8 digits" disabled>
@@ -43,7 +37,7 @@
     <div role="status"></div>`;
   const el = selector => box.querySelector(selector);
   const grip = el("[data-drag]"), field = el("input"), send = el("[data-submit] button");
-  const status = el("[role=status]"), choices = el("[data-choices]");
+  const status = el("[role=status]");
   const vv = window.visualViewport;
   let position = null, drag = null;
   const clamp = (x, low, high) => Math.max(low, Math.min(high,x));
@@ -74,62 +68,40 @@
   vv?.addEventListener("resize",place);
   vv?.addEventListener("scroll",place);
   new ResizeObserver(place).observe(box);
-  let prod = null, test = null, chosen = "", shown = "", busy = false, polling = false;
-  let confirmChange = false;
+  let prod = null, test = null, shown = "", busy = false, polling = false;
   let lastSend = "", feedback = "";
   function routes() {
     const now = Date.now();
     const p = prod && prod.until > now ? prod : null;
     const t = test && test.expires > now && test.until > now ? test : null;
-    return {p,t, target: (p && t) || confirmChange ? [p,t].find(a=>a && a.id===chosen) : p || t};
+    // One fresh code, one destination. Production has priority.
+    return {p,t,target:p||t};
   }
   function render() {
     if (lab.manual()) { field.value=""; box.remove(); return; }
     if (busy) return;
-    let {p,t,target} = routes();
-    if (!p && !t) {
-      confirmChange = false;
-      field.value = chosen = shown = "";
+    const {t,target} = routes();
+    if (!target) {
+      field.value = shown = "";
       box.remove();
       return;
     }
-    // Losing a recipient must never turn the next Enter into a send to another one.
-    if (shown && !shown.startsWith("choose:") && shown !== p?.id && shown !== t?.id) {
-      confirmChange = true;
-      chosen = "";
-      target = null;
-    }
-    if (!confirmChange && (!p || !t)) chosen = "";
-    const id = target?.id || "choose:" + (p?.id || "") + ":" + (t?.id || "");
+    const id = target.id;
     const change = shown !== id;
     if (change) field.value = "";
     shown = id;
-    const isLab = target && target===t;
-    const accent = !target ? "#f2f4ff" : isLab ? "#c4a7ff" : "#ff6600";
-    const used = target && (id===lastSend || (isLab && lab.used(id)));
-    const label = t && t.id.slice(0,10).toUpperCase();
-    choices.hidden = !(p && t) && !!target;
-    for (const [selector,option] of [["[data-prod]",p],["[data-lab]",t]]) {
-      const btn = el(selector);
-      btn.hidden = !option;
-      btn.setAttribute("aria-pressed",String(!!target && target===option));
-      btn.style.borderColor = target && target===option ? accent : "#62507d";
-    }
+    const isLab = target===t;
+    const accent = isLab ? "#c4a7ff" : "#ff6600";
+    const used = id===lastSend || (isLab && lab.used(id));
     box.style.borderColor = grip.style.color = send.style.backgroundColor = accent;
     send.style.color = "#10151f";
-    el("[data-drag] span").textContent = !target ? "RSA · Choose login" :
-      isLab ? "RSA · CMA test · " + label : "RSA · Production";
-    send.textContent = !target ? "Send" : isLab ? "Send to CMA test" : "Send to production";
-    field.disabled = send.disabled = !target || !!used;
-    if (change || used) status.textContent = used ? (lastSend===id ? feedback : "Already attempted. Wait for a new request.") :
-      !target ? (p && t ? "Two logins waiting. CMA test " + label :
-        "Login changed. Confirm " + (p ? "production." : "CMA test " + label)) : isLab ?
-      "Experimental · Isolated Boards + Train Lineup. Check the ID first." : "Production extractor is waiting.";
+    el("[data-drag] span").textContent = isLab ? "RSA · CMA test · " + id.slice(0,10).toUpperCase() : "RSA · Production";
+    field.disabled = send.disabled = used;
+    if (change || used) status.textContent = used ? (lastSend===id ? feedback : "Already sent. Waiting for login.") :
+      isLab ? "Experimental · Isolated Boards + Train Lineup" : "Production extractor is waiting.";
     if (!box.isConnected) document.body.appendChild(box);
     place();
   }
-  el("[data-prod]").onclick = () => { chosen=routes().p?.id || ""; render(); };
-  el("[data-lab]").onclick = () => { chosen=routes().t?.id || ""; render(); };
   send.onclick = async () => {
     const {target,t} = routes();
     if (busy || send.disabled || !target || target.id!==shown || lab.manual()) return render();
